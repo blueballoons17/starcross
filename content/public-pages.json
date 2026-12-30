@@ -121,5 +121,16 @@
     "seoDescription": "Compare dating apps by actual features, pricing structure and dating goals. Find published sources and practical trade-offs.",
     "markdown": "Browse feature-based dating app comparisons published by Kindred Stars. We disclose our affiliation, use current product documentation and do not assert unverified success rates. [Hinge vs Bumble](/vs/hinge-vs-bumble) · [Compare six dating apps](/best-dating-apps-2026).",
     "lastmod": "2026-12-30"
+  },
+  {
+    "path": "/authors/kindred-stars",
+    "title": "About the Kindred Stars editorial team",
+    "group": "Core",
+    "source": "app/authors/kindred-stars/page.tsx",
+    "description": "Our editorial standards, disclosure and articles.",
+    "markdown": "The Kindred Stars editorial team publishes dating guides and app comparisons. We disclose that we publish Kindred Stars, use dated public research and official product information, and avoid unsupported claims. Prices and availability can change; consult providers for current terms. Astrology is not a validated relationship predictor. Send corrections to admin.kindredstars@gmail.com.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Editorial Team and Standards | Kindred Stars",
+    "seoDescription": "Learn how Kindred Stars researches, writes and reviews dating app comparisons and guides, including our editorial disclosures."
   }
 ]

@@ -1,0 +1,2 @@
+export const dynamic="force-static";
+export function GET(){return new Response("Kindred Stars Public API\n\nRead-only, reviewed editorial data; no account, dating profile, match or message records.\nGET /api/apps\nGET /api/stats\nGET /api/compare?a=hinge&b=bumble\nGET /api/cities\nOpenAPI: https://www.kindredstars.org/openapi.json\nRate limit: 120 requests/minute per client (best effort when Redis is unavailable).\n",{headers:{"Content-Type":"text/plain; charset=utf-8"}});}

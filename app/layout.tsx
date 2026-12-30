@@ -28,6 +28,7 @@ const cinzel = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.origin),
+  alternates: { types: { "application/rss+xml": "/feed.xml", "application/feed+json": "/feed.json" } },
   title: "Kindred Stars | Astrology-Based Dating & Compatibility",
   description: "Explore astrology-based dating, discover profiles and use compatibility insights to start conversations with Kindred Stars.",
   openGraph: {
@@ -78,3 +79,4 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
+

@@ -90,6 +90,11 @@
       "/guides/how-to-start-online-dating",
       "/pricing",
       "/safety"
+    ],
+    "tags": [
+      "online-dating",
+      "app-comparison",
+      "relationship-goals"
     ]
   },
   {
@@ -176,6 +181,11 @@
       "/vs/hinge-vs-bumble",
       "/safety",
       "/pricing"
+    ],
+    "tags": [
+      "college",
+      "online-dating",
+      "app-comparison"
     ]
   },
   {
@@ -256,6 +266,11 @@
       "/guides/how-to-start-online-dating",
       "/pricing",
       "/safety"
+    ],
+    "tags": [
+      "app-comparison",
+      "relationship-goals",
+      "online-dating"
     ]
   },
   {
@@ -341,6 +356,11 @@
       "/vs/hinge-vs-bumble",
       "/safety",
       "/safety/reporting"
+    ],
+    "tags": [
+      "online-dating",
+      "relationship-goals",
+      "safety"
     ]
   }
 ]

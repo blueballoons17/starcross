@@ -17,6 +17,8 @@ test("published editorial content is long enough, source-backed, and linked", ()
     assert.ok(article.related.every(path => path !== articlePath(article) && paths.has(path)));
     assert.ok(article.seoDescription.length <= 155);
     assert.ok(article.author && article.publishedAt && article.lastmod);
+    assert.ok(article.tags.length >= 2 && new Set(article.tags).size === article.tags.length);
+    assert.ok(article.publishedAt <= article.lastmod);
     const stat = getStat(article);
     assert.ok(stat.context && stat.source.startsWith("https://") && stat.publishedAt);
     assert.ok(!ids.has(stat.id), "Repeat stat within initial editorial batch");

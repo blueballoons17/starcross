@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import { ArticleSchema, FAQPageSchema, ItemListSchema, ProductSchema } from "@/components/schema";
 import { articlePath, articleSources, getApps, getStat, publicPages, wordCount } from "@/lib/discovery/catalog.mjs";
+import { relatedPages } from "@/lib/discovery/related.mjs";
+import author from "@/content/authors/kindred-stars.json";
 import { brand } from "@/lib/discovery/brand.mjs";
 
 type Article = NonNullable<ReturnType<typeof import("@/lib/discovery/catalog.mjs").getArticle>>;
@@ -42,13 +44,13 @@ export function EditorialPage({ article }: { article: Article }) {
     <main className="max-w-5xl mx-auto px-5 sm:px-8 py-10 lg:py-16">
       <Breadcrumbs items={breadcrumbs} />
       <article className="max-w-4xl mx-auto mt-8">
-        <ArticleSchema article={{ headline: article.title, description: article.seoDescription, datePublished: article.publishedAt, dateModified: article.lastmod, author: { name: article.author, url: brand.origin + "/", type: "Organization" }, image: brand.image, wordCount: wordCount(article), path }} />
+        <ArticleSchema article={{ headline: article.title, description: article.seoDescription, datePublished: article.publishedAt, dateModified: article.lastmod, author: { name: article.author, url: brand.origin + author.path, type: "Organization" }, image: brand.image, wordCount: wordCount(article), path }} />
         <FAQPageSchema items={article.faq} />
         {apps.length > 0 && <ItemListSchema items={apps.map(app => ({ name: app.name, url: app.url }))} />}
         {article.kind === "comparison" && apps.filter(app => app.id !== "kindred-stars").map(app => <ProductSchema key={app.id} product={{ name: app.name, url: app.url, description: app.bestFor }} />)}
         <header className="max-w-3xl">
           <h1 className="font-serif text-4xl sm:text-5xl font-semibold leading-tight tracking-tight">{article.title}</h1>
-          <p className="mt-4 text-sm text-stone-600">Published by <Link href="/" className="underline underline-offset-2">{article.author}</Link> · Last updated <time dateTime={article.lastmod}>{date(article.lastmod)}</time></p>
+          <p className="mt-4 text-sm text-stone-600">Published by <Link href={author.path} className="underline underline-offset-2">{article.author}</Link> · Last updated <time dateTime={article.lastmod}>{date(article.lastmod)}</time></p>
         </header>
         <p className="mt-8 p-5 sm:p-7 rounded-2xl bg-indigo-50 border border-indigo-100 text-base leading-relaxed text-indigo-950">{article.summary}</p>
         <aside className="my-8 rounded-xl border-l-4 border-indigo-700 bg-white p-5">
@@ -57,7 +59,8 @@ export function EditorialPage({ article }: { article: Article }) {
           <p className="mt-2 text-sm text-stone-600">{stat.context} <a className="text-indigo-800 underline underline-offset-2" href={stat.source}>Pew Research Center, {stat.publishedAt.slice(0, 4)}</a>.</p>
         </aside>
         {apps.length > 0 && <section className="my-10"><h2 className="font-serif text-2xl font-semibold mb-4">Compare dating apps</h2><CompareTable apps={apps} /><p className="mt-3 text-xs text-stone-600">Features and subscription information may vary. Confirm current pricing and local availability before paying.</p></section>}
-        <div className="max-w-3xl">
+        <nav aria-label="On this page" className="my-8 rounded-xl border border-stone-200 bg-white p-5 lg:sticky lg:top-4 lg:float-right lg:ml-6 lg:w-52"><h2 className="font-semibold mb-3">On this page</h2><ul className="space-y-2 text-sm">{article.sections.map((section,i)=><li key={section.heading}><a href={"#section-"+(i+1)} className="text-indigo-800 underline underline-offset-2">{section.heading}</a></li>)}</ul></nav>
+        <div className="max-w-3xl lg:pr-6">
           {article.sections.map((section, i) => <section key={section.heading} id={"section-" + (i + 1)} className="mt-10 scroll-mt-6">
             <h2 className="font-serif text-2xl font-semibold mb-4">{section.heading}</h2>
             {section.paragraphs.map(paragraph => <p key={paragraph} className="text-stone-700 leading-8 mb-4">{paragraph}</p>)}
@@ -72,7 +75,7 @@ export function EditorialPage({ article }: { article: Article }) {
           </section>
           <section className="mt-12">
             <h2 className="font-serif text-2xl font-semibold mb-4">Related reading</h2>
-            <ul className="space-y-3">{article.related.map(href => { const page = publicPages.find(item => item.path === href); return page && <li key={href}><Link href={href} className="text-indigo-800 underline underline-offset-2">{page.title}</Link></li>; })}</ul>
+            <ul className="space-y-3">{relatedPages(article).map(page => <li key={page.path}><Link href={page.path} className="text-indigo-800 underline underline-offset-2">{page.title}</Link></li>)}</ul>
           </section>
         </div>
         <section className="mt-12 p-6 rounded-2xl bg-[#10142b] text-white">

@@ -1,9 +1,12 @@
 import { NextResponse } from "next/server";
-import type { NextRequest } from "next/server";
+import type { NextRequest, NextFetchEvent } from "next/server";
+import { recordTraffic } from "./lib/discovery/traffic-store";
 import { getToken } from "next-auth/jwt";
 import publicPaths from "./content/public-paths.json";
+import articles from "./content/editorial.json";
 
 const indexablePaths = new Set(publicPaths);
+const markdownPaths = new Set(articles.map(article => (article.kind === "comparison" ? "/vs/" : article.kind === "guide" ? "/guides/" : "/") + article.slug));
 
 // Routes that require login (but NOT a paid subscription — free tier can access these)
 const PROTECTED_ROUTES = ["/discover", "/matches", "/messages", "/astrology", "/profile", "/chat"];
@@ -19,7 +22,7 @@ function isPublic(pathname: string): boolean {
   return PUBLIC_ROUTES.some((r) => pathname === r || pathname.startsWith(r + "/") || pathname.startsWith(r));
 }
 
-export async function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest, event: NextFetchEvent) {
   const { pathname } = request.nextUrl;
   // Only canonicalize explicitly indexed marketing paths. Never modify account IDs,
   // API requests, asset URLs, case-sensitive checkout parameters or auth tokens.
@@ -28,6 +31,18 @@ export async function middleware(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = lower;
     return NextResponse.redirect(url, 301);
+  }
+
+  if (request.method === "GET" && indexablePaths.has(pathname) && process.env.DISCOVERY_TRAFFIC_ENABLED === "true") {
+    event.waitUntil(recordTraffic(pathname, request.headers.get("user-agent") ?? "", request.headers.get("referer") ?? ""));
+  }
+
+  if ((request.method === "GET" || request.method === "HEAD") && markdownPaths.has(pathname) && (request.nextUrl.searchParams.get("format") === "md" || /(?:^|,)\s*text\/markdown(?:\s*;[^,]*)?(?:,|$)/i.test(request.headers.get("accept") ?? ""))) {
+    const url = request.nextUrl.clone();
+    url.pathname = "/api/discovery-markdown";
+    url.search = "";
+    url.searchParams.set("path", pathname);
+    return NextResponse.rewrite(url);
   }
 
   // Let public routes and API routes through

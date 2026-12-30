@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Kindred Stars public information",
+    "title": "Kindred Stars public editorial API",
     "version": "1.0.0",
-    "description": "Read-only public discovery documents."
+    "description": "Reviewed informational data; no private account or user data."
   },
   "servers": [
     {
@@ -11,40 +11,115 @@
     }
   ],
   "paths": {
-    "/llms.txt": {
+    "/api/apps": {
       "get": {
-        "operationId": "getPublicPageIndex",
-        "summary": "Public page directory",
+        "operationId": "getApps",
+        "summary": "Get reviewed apps",
         "responses": {
           "200": {
-            "description": "Markdown-formatted plain text",
+            "description": "Reviewed public data",
             "content": {
-              "text/plain": {
+              "application/json": {
                 "schema": {
-                  "type": "string"
+                  "type": "object",
+                  "additionalProperties": true
                 }
               }
             }
+          },
+          "429": {
+            "description": "Rate limit exceeded"
           }
         }
       }
     },
-    "/llms-full.txt": {
+    "/api/stats": {
       "get": {
-        "operationId": "getPublicPageSummaries",
-        "summary": "Reviewed public page summaries",
+        "operationId": "getStats",
+        "summary": "Get reviewed stats",
         "responses": {
           "200": {
-            "description": "Markdown-formatted plain text",
+            "description": "Reviewed public data",
             "content": {
-              "text/plain": {
+              "application/json": {
                 "schema": {
-                  "type": "string"
+                  "type": "object",
+                  "additionalProperties": true
                 }
               }
             }
+          },
+          "429": {
+            "description": "Rate limit exceeded"
           }
         }
+      }
+    },
+    "/api/cities": {
+      "get": {
+        "operationId": "getCities",
+        "summary": "Get reviewed cities",
+        "responses": {
+          "200": {
+            "description": "Reviewed public data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded"
+          }
+        }
+      }
+    },
+    "/api/compare": {
+      "get": {
+        "operationId": "getCompare",
+        "summary": "Get reviewed compare",
+        "responses": {
+          "200": {
+            "description": "Reviewed public data",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Rate limit exceeded"
+          },
+          "400": {
+            "description": "Missing or invalid app IDs"
+          }
+        },
+        "parameters": [
+          {
+            "in": "query",
+            "name": "a",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "hinge"
+          },
+          {
+            "in": "query",
+            "name": "b",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "bumble"
+          }
+        ]
       }
     }
   }
