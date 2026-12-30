@@ -1,27 +1,36 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display, Cinzel } from "next/font/google";
+import { brand } from "@/lib/discovery/brand.mjs";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SessionProvider } from "@/components/SessionProvider";
 import { PostHogProvider } from "@/components/PostHogProvider";
 import { Toaster } from "@/components/ui/toaster";
 import { Analytics } from "@vercel/analytics/next";
+import { OrganizationSchema, WebSiteSchema } from "@/components/schema";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const playfair = Playfair_Display({
-  subsets: ["latin"],
+const inter = localFont({ src: "./fonts/InterVariable.woff2", variable: "--font-inter", weight: "100 900", display: "swap" });
+const playfair = localFont({
+  src: [
+    { path: "./fonts/PlayfairDisplay.ttf", weight: "400 900", style: "normal" },
+    { path: "./fonts/PlayfairDisplay-Italic.ttf", weight: "400 900", style: "italic" },
+  ],
   variable: "--font-playfair",
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
+  display: "swap",
+  preload: false,
 });
-const cinzel = Cinzel({
-  subsets: ["latin"],
+const cinzel = localFont({
+  src: "./fonts/Cinzel.ttf",
   variable: "--font-cinzel",
-  weight: ["400", "500", "600", "700"],
+  weight: "400 900",
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
-  title: "Kindred Stars | Find Your Cosmic Counterpart",
-  description: "An astrology-based compatibility platform. Discover meaningful connections through celestial alignment.",
+  metadataBase: new URL(brand.origin),
+  alternates: { types: { "application/rss+xml": "/feed.xml", "application/feed+json": "/feed.json" } },
+  title: "Kindred Stars | Astrology-Based Dating & Compatibility",
+  description: "Explore astrology-based dating, discover profiles and use compatibility insights to start conversations with Kindred Stars.",
   openGraph: {
     title: "Kindred Stars | Find Your Cosmic Counterpart",
     description: "Discover meaningful connections through celestial alignment.",
@@ -48,7 +57,6 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
   viewportFit: "cover",
 };
 
@@ -56,6 +64,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className={`${inter.variable} ${playfair.variable} ${cinzel.variable} font-sans min-h-screen bg-[#080B18] text-stone-100 antialiased`}>
+        <OrganizationSchema />
+        <WebSiteSchema />
         <SessionProvider>
           <PostHogProvider>
             <div className="relative">
@@ -69,3 +79,4 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
+

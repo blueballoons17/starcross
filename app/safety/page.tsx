@@ -1,10 +1,12 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
+import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter, H2, H3, P, UL } from "@/components/ui/legal-page-layout";
 
-export const metadata = {
-  title: "Safety Tips | Kindred Stars",
-  description: "Tips for staying safe while connecting on Kindred Stars.",
-};
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
+export function generateMetadata() { return publicMetadata("/safety"); }
 
 const SAFETY_NAV = [
   { href: "/safety",           label: "Safety Tips",      active: true  },
@@ -19,6 +21,7 @@ export default function SafetyTipsPage() {
       <LegalHeader />
 
       <main className="max-w-3xl mx-auto px-6 py-16">
+        <Breadcrumbs items={[{"name":"Home","path":"/"},{"name":"Online dating safety tips","path":"/safety"}]} className="text-stone-500 mb-8" />
         <div className="mb-10">
           <p className="text-xs uppercase tracking-widest text-stone-400 mb-3">Safety</p>
           <h1 className="font-serif text-4xl font-semibold text-stone-900 mb-3">Safety Tips</h1>

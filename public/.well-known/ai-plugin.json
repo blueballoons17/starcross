@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Kindred Stars",
+  "name_for_model": "kindred_stars",
+  "description_for_human": "Public information about Kindred Stars, an astrology-based dating platform.",
+  "description_for_model": "Retrieve public informational summaries and links about Kindred Stars. This read-only manifest does not provide access to user accounts, profiles, messages or match data.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://www.kindredstars.org/openapi.json"
+  },
+  "logo_url": "https://www.kindredstars.org/favicon.ico",
+  "contact_email": "admin.kindredstars@gmail.com",
+  "legal_info_url": "https://www.kindredstars.org/terms"
+}

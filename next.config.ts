@@ -3,16 +3,25 @@ import { withSentryConfig } from "@sentry/nextjs";
 
 const nextConfig: NextConfig = {
   images: {
+    formats: ["image/avif", "image/webp"],
     remotePatterns: [
       {
         protocol: "https",
         hostname: "*.public.blob.vercel-storage.com",
       },
+      { protocol: "https", hostname: "randomuser.me", pathname: "/api/portraits/**" },
     ],
   },
   experimental: {},
   async redirects() {
     return [
+      // Canonicalize the apex domain, without redirecting Vercel preview hosts.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "kindredstars\\.org" }],
+        destination: "https://www.kindredstars.org/:path*",
+        permanent: true,
+      },
       // Force HTTPS — redirect http://kindredstars.org → https://www.kindredstars.org
       {
         source: "/:path*",
@@ -24,9 +33,14 @@ const nextConfig: NextConfig = {
   },
 
   async headers() {
+    const privateRoutes = ["api", "admin", "discover", "matches", "messages", "astrology", "profile", "chat", "onboarding", "login", "signup", "forgot-password", "reset-password", "uploads"];
     return [
+      ...privateRoutes.map((route) => ({
+        source: `/${route}/:path*`,
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
+      })),
       {
-        source: "/:path*",
+        source: "/((?!embed/compare(?:/|$)).*)",
         headers: [
           { key: "X-Frame-Options", value: "DENY" },
           { key: "X-Content-Type-Options", value: "nosniff" },
@@ -71,3 +85,4 @@ const sentryOptions = {
 export default process.env.NEXT_PUBLIC_SENTRY_DSN
   ? withSentryConfig(nextConfig, sentryOptions)
   : nextConfig;
+

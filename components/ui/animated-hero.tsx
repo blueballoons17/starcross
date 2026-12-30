@@ -40,7 +40,7 @@ export function AnimatedHero({
         `position: relative` allows the absolute child to size against it.
       */}
       <span className="relative flex-1 min-w-0 w-full flex items-center justify-center">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           <motion.span
             key={index}
             className="font-serif italic"

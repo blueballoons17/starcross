@@ -1,0 +1,9 @@
+{
+  "default": "en-US",
+  "markets": [
+    {"locale":"en-US","prefix":"","published":true},
+    {"locale":"en-GB","prefix":"/uk","published":false},
+    {"locale":"en-CA","prefix":"/ca","published":false},
+    {"locale":"en-AU","prefix":"/au","published":false}
+  ]
+}

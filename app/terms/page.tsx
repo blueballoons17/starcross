@@ -1,9 +1,11 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
+import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import { LegalHeader, LegalFooter, H2, H3, P, UL } from "@/components/ui/legal-page-layout";
 
-export const metadata = {
-  title: "Terms of Service | Kindred Stars",
-  description: "The terms and conditions governing your use of Kindred Stars.",
-};
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
+export function generateMetadata() { return publicMetadata("/terms"); }
 
 const LAST_UPDATED = "June 2, 2026";
 const EMAIL = "admin.kindredstars@gmail.com";
@@ -14,6 +16,7 @@ export default function TermsPage() {
       <LegalHeader />
 
       <main className="max-w-3xl mx-auto px-6 py-16">
+        <Breadcrumbs items={[{"name":"Home","path":"/"},{"name":"Terms of service","path":"/terms"}]} className="text-stone-500 mb-8" />
         {/* Title block */}
         <div className="mb-12">
           <p className="text-xs uppercase tracking-widest text-stone-400 mb-3">Legal</p>

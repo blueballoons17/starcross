@@ -1,0 +1,20 @@
+[
+  {
+    "id": "university-of-pennsylvania",
+    "name": "University of Pennsylvania",
+    "city": "philadelphia",
+    "source": "https://hr.wharton.upenn.edu/philadelphia-campus/"
+  },
+  {
+    "id": "drexel-university",
+    "name": "Drexel University",
+    "city": "philadelphia",
+    "source": "https://drexel.edu/about/locations/university-city-campus"
+  },
+  {
+    "id": "temple-university",
+    "name": "Temple University",
+    "city": "philadelphia",
+    "source": "https://bulletin.temple.edu/undergraduate/campuses/main-campus/"
+  }
+]

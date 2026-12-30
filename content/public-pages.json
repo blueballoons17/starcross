@@ -1,0 +1,213 @@
+[
+  {
+    "path": "/",
+    "title": "Kindred Stars — Astrology-based dating",
+    "group": "Core",
+    "source": "app/page.tsx",
+    "description": "Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.",
+    "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign synastry, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
+    "lastmod": "2026-12-30",
+    "contentSource": "components/marketing/HomePage.tsx",
+    "seoTitle": "Kindred Stars | Astrology-Based Dating & Compatibility",
+    "seoDescription": "Explore astrology-based dating, discover profiles and use compatibility insights to start conversations with Kindred Stars."
+  },
+  {
+    "path": "/pricing",
+    "title": "Kindred Stars pricing",
+    "group": "Core",
+    "source": "app/pricing/page.tsx",
+    "description": "Compare the free experience with the Kindred Stars+ subscription and see current subscription details.",
+    "markdown": "Kindred Stars offers a free option and an optional Kindred Stars+ subscription. The pricing page describes paid access to unlimited swipes, messaging all matches, the full synastry chart, deeper compatibility breakdowns, seeing likes, and priority profile visibility. Consult the live pricing page for the current price, billing terms and available features. The subscription is optional; a compatibility score is not a guarantee of relationship outcomes.",
+    "lastmod": "2026-12-30",
+    "contentSource": "components/marketing/PricingContent.tsx",
+    "seoTitle": "Kindred Stars Pricing | Free and Kindred Stars+",
+    "seoDescription": "Explore Kindred Stars' free dating experience and optional Kindred Stars+ subscription, including features and current pricing."
+  },
+  {
+    "path": "/safety",
+    "title": "Online dating safety tips",
+    "group": "Guides",
+    "source": "app/safety/page.tsx",
+    "description": "Practical safety guidance for connecting with people online and meeting in person.",
+    "markdown": "Before meeting someone, never send money or share financial details, consider a phone or video call, and tell someone you trust about your plans. Meet in a public location, arrange independent transportation and leave if you feel uncomfortable. Respect boundaries and report concerning behaviour. See the safety page for the full guidance and links to reporting and support.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online Dating Safety Tips | Kindred Stars",
+    "seoDescription": "Practical guidance for meeting people online, avoiding scams, planning first dates safely and respecting boundaries."
+  },
+  {
+    "path": "/safety/features",
+    "title": "Safety features",
+    "group": "Guides",
+    "source": "app/safety/features/page.tsx",
+    "description": "Kindred Stars' published information about safety controls, blocking, reporting and visibility.",
+    "markdown": "The safety features page describes privacy and visibility controls, blocking, reporting, and unmatching. Review the live page and the in-app controls for details. No dating platform can guarantee another person's identity or behaviour.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating Safety Features | Kindred Stars",
+    "seoDescription": "Learn about Kindred Stars' published privacy controls, blocking, reporting, and profile visibility options."
+  },
+  {
+    "path": "/safety/reporting",
+    "title": "Reporting concerns",
+    "group": "Guides",
+    "source": "app/safety/reporting/page.tsx",
+    "description": "How to report suspected scams, harassment, fake profiles and other violations.",
+    "markdown": "Use the report option in the platform to flag concerning behaviour, choose a reason and submit relevant context. The reporting page describes the process, types of concerns and available contact information. If you face immediate danger, contact local emergency services.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Report Dating Safety Concerns | Kindred Stars",
+    "seoDescription": "Learn how to report concerns such as harassment, scams and suspected fake profiles on Kindred Stars."
+  },
+  {
+    "path": "/safety/resources",
+    "title": "Safety resources",
+    "group": "Guides",
+    "source": "app/safety/resources/page.tsx",
+    "description": "External organisations and resources for safety and support.",
+    "markdown": "The safety resources page links to external organisations that provide support for abuse, fraud and other safety concerns. Visit the original page for the current directory and details.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online Dating Safety Resources | Kindred Stars",
+    "seoDescription": "Find the Kindred Stars directory of external organizations and resources for dating safety, abuse and fraud support."
+  },
+  {
+    "path": "/privacy",
+    "title": "Privacy policy",
+    "group": "Core",
+    "source": "app/privacy/page.tsx",
+    "description": "Read Kindred Stars' policy on information collection, use, sharing and privacy rights.",
+    "markdown": "The privacy policy explains how information is handled, including account information and birth data used to generate astrological profiles and compatibility metrics. Read the complete current policy at its canonical page; this summary does not replace it.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Privacy Policy | Kindred Stars",
+    "seoDescription": "Learn how Kindred Stars handles account information, birth data, compatibility insights and your privacy choices."
+  },
+  {
+    "path": "/terms",
+    "title": "Terms of service",
+    "group": "Core",
+    "source": "app/terms/page.tsx",
+    "description": "Kindred Stars' service terms, eligibility, subscriptions and astrology disclaimer.",
+    "markdown": "The terms of service govern the use of Kindred Stars and explain eligibility, acceptable conduct, subscriptions and legal conditions. Astrological interpretations are entertainment and self-reflection, not scientifically validated relationship predictions. Read the complete current terms at their canonical page.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Terms of Service | Kindred Stars",
+    "seoDescription": "Read Kindred Stars' terms, eligibility, subscription conditions and limitations of astrology-based compatibility."
+  },
+  {
+    "path": "/cookies",
+    "title": "Cookie policy",
+    "group": "Core",
+    "source": "app/cookies/page.tsx",
+    "description": "Information about cookies and similar technologies used by Kindred Stars.",
+    "markdown": "Read the cookie policy for details of cookies and similar technologies, their purposes and available choices. The original policy is authoritative.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Cookie Policy | Kindred Stars",
+    "seoDescription": "Read how Kindred Stars uses cookies and similar technologies, and learn about available privacy choices."
+  },
+  {
+    "path": "/guides",
+    "title": "Dating guides",
+    "group": "Guides",
+    "source": "app/guides/page.tsx",
+    "description": "Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.",
+    "seoTitle": "Dating Guides | Kindred Stars",
+    "seoDescription": "Practical advice for adult daters: how to start dating, choose an app, create a profile and arrange safer first dates.",
+    "markdown": "Browse dating guides and comparisons for adults. Our guides focus on realistic steps, safety and mutual respect; astrology is optional entertainment. [Start dating online](/guides/how-to-start-online-dating) · [Compare apps](/best-dating-apps-2026).",
+    "lastmod": "2026-12-30"
+  },
+  {
+    "path": "/vs",
+    "title": "Dating app comparisons",
+    "group": "Comparisons",
+    "source": "app/vs/page.tsx",
+    "description": "Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.",
+    "seoTitle": "Dating App Comparisons | Kindred Stars",
+    "seoDescription": "Compare dating apps by actual features, pricing structure and dating goals. Find published sources and practical trade-offs.",
+    "markdown": "Browse feature-based dating app comparisons published by Kindred Stars. We disclose our affiliation, use current product documentation and do not assert unverified success rates. [Hinge vs Bumble](/vs/hinge-vs-bumble) · [Compare six dating apps](/best-dating-apps-2026).",
+    "lastmod": "2026-12-30"
+  },
+  {
+    "path": "/authors/kindred-stars",
+    "title": "About the Kindred Stars editorial team",
+    "group": "Core",
+    "source": "app/authors/kindred-stars/page.tsx",
+    "description": "Our editorial standards, disclosure and articles.",
+    "markdown": "The Kindred Stars editorial team publishes dating guides and app comparisons. We disclose that we publish Kindred Stars, use dated public research and official product information, and avoid unsupported claims. Prices and availability can change; consult providers for current terms. Astrology is not a validated relationship predictor. Send corrections to admin.kindredstars@gmail.com.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Editorial Team and Standards | Kindred Stars",
+    "seoDescription": "Learn how Kindred Stars researches, writes and reviews dating app comparisons and guides, including our editorial disclosures."
+  },
+  {
+    "path": "/tools",
+    "title": "Free dating tools",
+    "group": "Core",
+    "source": "app/tools/page.tsx",
+    "description": "Explore free browser-based tools for dating profiles and app selection.",
+    "markdown": "Explore browser-only dating tools: a profile checklist and app discovery quiz. No account required.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Free dating tools | Kindred Stars",
+    "seoDescription": "Explore free browser-based tools for dating profiles and app selection."
+  },
+  {
+    "path": "/tools/profile-grader",
+    "title": "Dating profile checklist",
+    "group": "Guides",
+    "source": "app/tools/profile-grader/page.tsx",
+    "description": "Review dating profile basics without uploading any photos.",
+    "markdown": "A six-item interactive checklist reviews profile clarity, conversation starters, honesty and privacy. It is not an attractiveness score and stores no answers.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating profile checklist | Kindred Stars",
+    "seoDescription": "Review dating profile basics without uploading any photos."
+  },
+  {
+    "path": "/tools/which-dating-app-quiz",
+    "title": "Which dating app should I try?",
+    "group": "Guides",
+    "source": "app/tools/which-dating-app-quiz/page.tsx",
+    "description": "Compare app discovery styles using a short, browser-only quiz.",
+    "markdown": "Compare prompt-led, swipe-based, curated and astrology-based discovery styles. Suggestions reflect documented features, not predicted match success.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Which dating app should I try? | Kindred Stars",
+    "seoDescription": "Compare app discovery styles using a short, browser-only quiz."
+  },
+  {
+    "path": "/research",
+    "title": "Online dating research and statistics",
+    "group": "Research",
+    "source": "app/research/page.tsx",
+    "description": "Explore dated online dating survey findings from external researchers.",
+    "markdown": "Dated Pew Research Center statistics on U.S. dating app use and experiences. These are external studies, not a Kindred Stars survey.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online dating research and statistics | Kindred Stars",
+    "seoDescription": "Explore dated online dating survey findings from external researchers."
+  },
+  {
+    "path": "/changelog",
+    "title": "Discovery changelog",
+    "group": "News",
+    "source": "app/changelog/page.tsx",
+    "description": "Track dated changes to Kindred Stars public editorial content.",
+    "markdown": "December 30, 2026: reviewed editorial guides, comparison pages, author disclosure, feeds, external research summaries and browser-based tools. No matching-algorithm change.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Discovery changelog | Kindred Stars",
+    "seoDescription": "Track dated changes to Kindred Stars public editorial content."
+  },
+  {
+    "path": "/embed",
+    "title": "Embed a dating app comparison",
+    "group": "Core",
+    "source": "app/embed/page.tsx",
+    "description": "Share a public, read-only dating app comparison widget.",
+    "markdown": "Embed a read-only comparison of two reviewed dating apps, with no personalized data or login. Choose distinct app IDs in the widget URL. Pricing can change; comparisons describe features, not match success.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Embed a Dating App Comparison | Kindred Stars",
+    "seoDescription": "Share a privacy-conscious, read-only dating app comparison widget. Choose two reviewed apps and embed their feature and pricing table."
+  },
+  {
+    "path": "/cities",
+    "title": "Dating guides by city",
+    "group": "Cities",
+    "source": "app/cities/page.tsx",
+    "description": "Explore reviewed local dating guides for U.S. cities.",
+    "markdown": "Our growing city guide catalog begins with Philadelphia. We use dated Census population estimates and official university and transit sources. City population is not app membership. [Philadelphia dating guide](/best-dating-apps-philadelphia-2026).",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating Guides by City | Kindred Stars",
+    "seoDescription": "Explore reviewed local dating guides and research-backed city context, beginning with Philadelphia."
+  }
+]

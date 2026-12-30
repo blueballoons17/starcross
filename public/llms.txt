@@ -1,0 +1,48 @@
+# Kindred Stars
+
+> Astrology-based dating platform for exploring compatibility and meaningful connections. Astrology is for entertainment and self-reflection, not a scientifically validated predictor of relationship success.
+
+## Core
+
+- [Kindred Stars — Astrology-based dating](https://www.kindredstars.org/): Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.
+- [Kindred Stars pricing](https://www.kindredstars.org/pricing): Compare the free experience with the Kindred Stars+ subscription and see current subscription details.
+- [Privacy policy](https://www.kindredstars.org/privacy): Read Kindred Stars' policy on information collection, use, sharing and privacy rights.
+- [Terms of service](https://www.kindredstars.org/terms): Kindred Stars' service terms, eligibility, subscriptions and astrology disclaimer.
+- [Cookie policy](https://www.kindredstars.org/cookies): Information about cookies and similar technologies used by Kindred Stars.
+- [About the Kindred Stars editorial team](https://www.kindredstars.org/authors/kindred-stars): Our editorial standards, disclosure and articles.
+- [Free dating tools](https://www.kindredstars.org/tools): Explore free browser-based tools for dating profiles and app selection.
+- [Embed a dating app comparison](https://www.kindredstars.org/embed): Share a public, read-only dating app comparison widget.
+
+## Comparisons
+
+- [Dating app comparisons](https://www.kindredstars.org/vs): Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.
+- [Hinge vs Bumble: which dating app fits your style?](https://www.kindredstars.org/vs/hinge-vs-bumble): Compare Hinge and Bumble's profile formats, conversation flow, subscription approach and practical trade-offs for intentional dating.
+
+## Cities
+
+- [Dating guides by city](https://www.kindredstars.org/cities): Explore reviewed local dating guides for U.S. cities.
+
+## Guides
+
+- [Online dating safety tips](https://www.kindredstars.org/safety): Practical safety guidance for connecting with people online and meeting in person.
+- [Safety features](https://www.kindredstars.org/safety/features): Kindred Stars' published information about safety controls, blocking, reporting and visibility.
+- [Reporting concerns](https://www.kindredstars.org/safety/reporting): How to report suspected scams, harassment, fake profiles and other violations.
+- [Safety resources](https://www.kindredstars.org/safety/resources): External organisations and resources for safety and support.
+- [Dating guides](https://www.kindredstars.org/guides): Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.
+- [Dating profile checklist](https://www.kindredstars.org/tools/profile-grader): Review dating profile basics without uploading any photos.
+- [Which dating app should I try?](https://www.kindredstars.org/tools/which-dating-app-quiz): Compare app discovery styles using a short, browser-only quiz.
+- [I want to start dating: a practical beginner's guide](https://www.kindredstars.org/guides/how-to-start-online-dating): A practical guide to deciding what you want, choosing an app, building a profile, starting conversations and planning safe first dates.
+
+## Research
+
+- [Online dating research and statistics](https://www.kindredstars.org/research): Explore dated online dating survey findings from external researchers.
+
+## Listicles
+
+- [Best dating apps in 2026: choose the right fit](https://www.kindredstars.org/best-dating-apps-2026): Compare Hinge, Bumble, Tinder, Coffee Meets Bagel, The League and Kindred Stars by features, price structure and dating goals.
+- [Best dating apps for college students in 2026](https://www.kindredstars.org/best-dating-apps-college-students-2026): Compare adult dating apps for college life, limited budgets, busy schedules, different relationship goals and safe campus dating.
+- [Best dating apps in Philadelphia (2026): a local guide](https://www.kindredstars.org/best-dating-apps-philadelphia-2026): Compare dating app styles for Philadelphia, from University City to Center City, with practical local dating and safety advice.
+
+## News
+
+- [Discovery changelog](https://www.kindredstars.org/changelog): Track dated changes to Kindred Stars public editorial content.

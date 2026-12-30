@@ -1,10 +1,12 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
+import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter, H2, H3, P, UL } from "@/components/ui/legal-page-layout";
 
-export const metadata = {
-  title: "Privacy Policy | Kindred Stars",
-  description: "How Kindred Stars collects, uses, and protects your personal information.",
-};
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
+export function generateMetadata() { return publicMetadata("/privacy"); }
 
 const LAST_UPDATED = "May 30, 2026";
 
@@ -14,6 +16,7 @@ export default function PrivacyPage() {
       <LegalHeader />
 
       <main className="max-w-3xl mx-auto px-6 py-16">
+        <Breadcrumbs items={[{"name":"Home","path":"/"},{"name":"Privacy policy","path":"/privacy"}]} className="text-stone-500 mb-8" />
         {/* Title block */}
         <div className="mb-12">
           <p className="text-xs uppercase tracking-widest text-stone-400 mb-3">Legal</p>
