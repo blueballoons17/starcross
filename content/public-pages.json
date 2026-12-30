@@ -5,7 +5,7 @@
     "group": "Core",
     "source": "app/page.tsx",
     "description": "Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.",
-    "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign-pair heuristics, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Matching methodology](/guides/how-kindred-stars-matching-works) · [Birth chart compatibility](/guides/birth-chart-compatibility) · [Astrology dating app comparisons](/best-astrology-dating-apps) · [Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
+    "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign-pair heuristics, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Matching methodology](/guides/how-kindred-stars-matching-works) · [Birth chart compatibility](/guides/birth-chart-compatibility) · [Astrology dating app comparisons](/best-astrology-dating-apps) · [Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms) Explore our [free zodiac calculator](/tools/zodiac-compatibility-calculator), [NUiT alternatives](/nuit-alternatives) and [press resources](/press).",
     "lastmod": "2026-12-30",
     "contentSource": "components/marketing/HomePage.tsx",
     "seoTitle": "Kindred Stars | Astrology-Based Dating & Compatibility",
@@ -138,11 +138,11 @@
     "title": "Free dating tools",
     "group": "Core",
     "source": "app/tools/page.tsx",
-    "description": "Explore free browser-based tools for dating profiles and app selection.",
-    "markdown": "Explore browser-only dating tools: a profile checklist and app discovery quiz. No account required.",
+    "description": "Free browser-based zodiac calculator, dating profile checklist and app selection quiz.",
+    "markdown": "Free browser-only dating tools: [zodiac compatibility calculator](/tools/zodiac-compatibility-calculator), [profile checklist](/tools/profile-grader) and [app discovery quiz](/tools/which-dating-app-quiz). No account required.",
     "lastmod": "2026-12-30",
     "seoTitle": "Free dating tools | Kindred Stars",
-    "seoDescription": "Explore free browser-based tools for dating profiles and app selection."
+    "seoDescription": "Free browser-based zodiac calculator, dating profile checklist and app selection quiz."
   },
   {
     "path": "/tools/profile-grader",
@@ -172,7 +172,7 @@
     "group": "Research",
     "source": "app/research/page.tsx",
     "description": "Explore dated online dating survey findings from external researchers.",
-    "markdown": "Dated Pew Research Center survey statistics on dating and astrology practices and Census Bureau city population information. These are external sources, not an original Kindred Stars survey; none measures Kindred Stars membership or validates astrology-based matching.",
+    "markdown": "Dated Pew Research Center survey statistics on dating and astrology practices and Census Bureau city population information. These are external sources, not an original Kindred Stars survey; none measures Kindred Stars membership or validates astrology-based matching. The [public zodiac calculator methodology and matrix](/research/zodiac-compatibility-methodology) is a reproducible illustrative dataset, not survey findings.",
     "lastmod": "2026-12-30",
     "seoTitle": "Online dating research and statistics | Kindred Stars",
     "seoDescription": "Explore dated online dating survey findings from external researchers."
@@ -183,7 +183,7 @@
     "group": "News",
     "source": "app/changelog/page.tsx",
     "description": "Track dated changes to Kindred Stars public editorial content.",
-    "markdown": "December 30, 2026: reviewed editorial guides, comparison pages, author disclosure, feeds, external research summaries and browser-based tools. No matching-algorithm change.",
+    "markdown": "December 30, 2026: reviewed editorial guides, comparison pages, author disclosure, feeds, external research summaries and browser-based tools. No matching-algorithm change. Added a free sun-sign calculator, its open scoring matrix, a NUiT alternatives guide and press resources; updated NUiT service status.",
     "lastmod": "2026-12-30",
     "seoTitle": "Discovery changelog | Kindred Stars",
     "seoDescription": "Track dated changes to Kindred Stars public editorial content."
@@ -209,5 +209,38 @@
     "lastmod": "2026-12-30",
     "seoTitle": "Dating Guides by City | Kindred Stars",
     "seoDescription": "Explore reviewed local dating guides and research-backed city context, beginning with Philadelphia."
+  },
+  {
+    "path": "/tools/zodiac-compatibility-calculator",
+    "title": "Free zodiac compatibility calculator",
+    "group": "Guides",
+    "source": "app/tools/zodiac-compatibility-calculator/page.tsx",
+    "description": "Choose any two sun signs for a free illustrative score, explanation and conversation prompts.",
+    "markdown": "Choose any two of 12 sun signs. The free browser calculator uses only selected signs, comparing element (45%), modality (25%) and symbolic sign-wheel distance (30%). No profile or birth date is required; the tool has no submission API. This illustrative score is not a probability, precise natal chart, or the Kindred Stars app score. Read the [public scoring formula and all 144 pairs](/research/zodiac-compatibility-methodology).",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Free Zodiac Compatibility Calculator | Kindred Stars",
+    "seoDescription": "Compare any two zodiac sun signs for free. Get a symbolic score, three dimensions and conversation prompts. No account or birth date required."
+  },
+  {
+    "path": "/research/zodiac-compatibility-methodology",
+    "title": "Zodiac compatibility scoring methodology and matrix",
+    "group": "Research",
+    "source": "app/research/zodiac-compatibility-methodology/page.tsx",
+    "description": "A transparent versioned score formula and downloadable 144-pair sign matrix.",
+    "markdown": "Version 1.0, December 30, 2026. Illustrative formula: round(0.45 × element + 0.25 × modality + 0.30 × pattern). Element: same 90, Fire–Air/Earth–Water 80, others 55. Modality: same 65, different 85. Pattern by shortest sign-wheel distance 0–6: 85, 60, 80, 55, 90, 60, 75. All 144 ordered pairs (78 unordered, including self-pairs), symmetric. [Download the generated CSV](/zodiac-compatibility-matrix.csv), not empirical research or relationship predictions. [Use the calculator](/tools/zodiac-compatibility-calculator).",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Zodiac Compatibility Matrix & Scoring Method | Kindred Stars",
+    "seoDescription": "Read the exact free zodiac calculator formula and download all 144 ordered combinations. An illustrative dataset, not empirical research."
+  },
+  {
+    "path": "/press",
+    "title": "Kindred Stars press and creator resources",
+    "group": "Core",
+    "source": "app/press/page.tsx",
+    "description": "Product facts, free resources and contact information for independent reviewers.",
+    "markdown": "Kindred Stars is a web-based astrology-themed dating service offering profiles, discovery, matching, messaging and interpretive scores. Independent reviewers may try the [free calculator](/tools/zodiac-compatibility-calculator), [public scoring method](/research/zodiac-compatibility-methodology), [NUiT alternatives guide](/nuit-alternatives), [pricing](/pricing) and [editorial standards](/authors/kindred-stars). Contact admin.kindredstars@gmail.com for coverage or corrections. No unverified success rates, user counts or endorsements.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Press and Creator Resources | Kindred Stars",
+    "seoDescription": "Product facts, independent reviewer resources, public methodology, free dating tools and contact information for Kindred Stars."
   }
 ]

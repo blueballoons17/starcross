@@ -3,6 +3,8 @@ import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import { publicPages, articleSource } from "../lib/discovery/catalog.mjs";
 
+import { zodiacCsv } from "../lib/discovery/zodiac.mjs";
+
 const root = fileURLToPath(new URL("../", import.meta.url));
 const origin = "https://www.kindredstars.org";
 const pages = publicPages;
@@ -35,7 +37,7 @@ const map = groups.map(group => {
 const overview = intro + "\n" + map + "\n";
 const full = intro + "\nThis document contains the reviewed editorial pages in full and summaries of existing application and policy pages. Follow canonical links for the current original pages. Authenticated and user-generated content is excluded.\n\n" +
   pages.map(page => "## " + page.title + "\n\nCanonical URL: " + url(page) + "\n\n" + page.markdown.replace(/\]\((\/[^)]*)\)/g, "](" + origin + "$1)") + "\n").join("\n---\n\n");
-for (const [name, body] of [["llms.txt", overview], ["llms-full.txt", full]]) {
+for (const [name, body] of [["llms.txt", overview], ["llms-full.txt", full], ["zodiac-compatibility-matrix.csv", zodiacCsv()]]) {
   const file = resolve(root, "public", name);
   if (process.argv.includes("--check")) {
     if (!existsSync(file) || readFileSync(file, "utf8") !== body) throw new Error(name + " is stale; run npm run discovery:generate");

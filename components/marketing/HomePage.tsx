@@ -948,6 +948,8 @@ export default function HomePage() {
                   <li><Link href="/best-dating-apps-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Compare dating apps</Link></li>
                   <li><Link href="/best-dating-apps-college-students-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Dating in college</Link></li>
                   <li><Link href="/guides" className="text-stone-500 hover:text-stone-300 transition-colors">Dating guides</Link></li>
+                  <li><Link href="/tools/zodiac-compatibility-calculator" className="text-stone-500 hover:text-stone-300 transition-colors">Free zodiac compatibility calculator</Link></li>
+                  <li><Link href="/nuit-alternatives" className="text-stone-500 hover:text-stone-300 transition-colors">NUiT alternatives</Link></li>
                   <li><Link href="/best-astrology-dating-apps" className="text-stone-500 hover:text-stone-300 transition-colors">Astrology dating apps</Link></li>
                   <li><Link href="/best-dating-apps-for-serious-relationships" className="text-stone-500 hover:text-stone-300 transition-colors">Dating for relationships</Link></li>
                   <li><Link href="/guides/how-kindred-stars-matching-works" className="text-stone-500 hover:text-stone-300 transition-colors">Matching methodology</Link></li>
@@ -960,6 +962,7 @@ export default function HomePage() {
                 <p className="text-stone-500 font-semibold uppercase tracking-[0.14em] mb-3">Company</p>
                 <ul className="space-y-2.5">
                   <li><Link href="/pricing" className="text-stone-500 hover:text-stone-300 transition-colors">Pricing</Link></li>
+                  <li><Link href="/press" className="text-stone-500 hover:text-stone-300 transition-colors">Press and creator resources</Link></li>
                   <li><a href="mailto:admin.kindredstars@gmail.com" className="text-stone-500 hover:text-stone-300 transition-colors">Contact</a></li>
                 </ul>
               </div>

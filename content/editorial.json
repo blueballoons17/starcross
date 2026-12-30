@@ -477,8 +477,8 @@
     "kind": "listicle",
     "title": "Best astrology dating apps: compare chart-based and astrology-themed options",
     "seoTitle": "Best Astrology Dating Apps | Kindred Stars",
-    "seoDescription": "Compare Kindred Stars, NUiT and Stars Align by features, pricing considerations and the limits of astrology-based compatibility scores.",
-    "summary": "For astrology-themed dating, compare NUiT, Stars Align and Kindred Stars by their actual features and availability. NUiT describes natal charts and different types of connections; Stars Align describes a chart-based dating beta; Kindred Stars offers dating profiles and a sign-based compatibility breakdown. None of these features establishes whether a relationship will succeed.",
+    "seoDescription": "Compare astrology dating apps, NUiT’s announced transition, Stars Align beta access and Kindred Stars’ web-based experience.",
+    "summary": "Compare current astrology dating options by actual features and access. NUiT has announced discontinuation of its current dating app while rebuilding; Stars Align describes a chart-based beta; Kindred Stars offers web-based dating profiles and sign-based compatibility insights. None predicts relationship success.",
     "statId": "astrology-or-divination",
     "appIds": [
       "nuit",
@@ -499,9 +499,9 @@
         ]
       },
       {
-        "heading": "NUiT: chart exploration and different connection types",
+        "heading": "NUiT: announced service transition",
         "paragraphs": [
-          "NUiT's official materials describe natal charts, synastry scores, and ways to explore romance, friendship, chemistry and other connections. This can appeal to people who want to learn astrological terminology or discuss a chart with another person. Someone who primarily wants to arrange dates should check the current app experience, discoverability in their city, and whether the people they encounter share their goals.",
+          "NUiT’s official transition notice says its current dating app will be discontinued while the team rebuilds its experience. Its prior product materials described natal charts, synastry and romance, friendship and chemistry insights. These are historical feature descriptions, not evidence that the current app is available. Check the official transition notice for updates and whether any successor service has launched.",
           "The useful question is not whether a number looks impressive, but whether the feature helps you ask a better question. A chart comparison could lead to a conversation about how you make plans or what makes you feel heard. It cannot tell you whether the person will respect your boundaries."
         ]
       },
@@ -523,7 +523,7 @@
     "faq": [
       {
         "question": "What dating apps use astrology?",
-        "answer": "NUiT, Stars Align and Kindred Stars describe astrology-related discovery or dating features. Their availability, matching methods and communities differ."
+        "answer": "Kindred Stars is a web-based astrology-themed dating option; Stars Align describes a beta, and NUiT announced a service transition while it rebuilds. Check current access and feature scope before choosing."
       },
       {
         "question": "Is Kindred Stars a full natal chart calculator?",
@@ -535,6 +535,8 @@
       }
     ],
     "related": [
+      "/nuit-alternatives",
+      "/tools/zodiac-compatibility-calculator",
       "/guides/birth-chart-compatibility",
       "/guides/how-kindred-stars-matching-works",
       "/vs/kindred-stars-vs-nuit",
@@ -545,6 +547,14 @@
       {
         "name": "Helgertz and Scott (2020) — longitudinal study of astrological marriage and divorce predictions",
         "url": "https://link.springer.com/article/10.1186/s41118-020-00103-5"
+      },
+      {
+        "name": "NUiT — official service transition notice",
+        "url": "https://nuitapp.com/cosmic-connection-blog/nuit-transition-news/"
+      },
+      {
+        "name": "NUiT — historical product description",
+        "url": "https://nuitapp.com/about/"
       }
     ]
   },
@@ -615,7 +625,8 @@
       "/best-astrology-dating-apps",
       "/vs/kindred-stars-vs-nuit",
       "/guides/how-to-start-online-dating",
-      "/safety"
+      "/safety",
+      "/tools/zodiac-compatibility-calculator"
     ],
     "sources": [
       {
@@ -694,7 +705,8 @@
       "/vs/kindred-stars-vs-nuit",
       "/pricing",
       "/privacy",
-      "/safety"
+      "/safety",
+      "/tools/zodiac-compatibility-calculator"
     ],
     "sources": [
       {
@@ -790,10 +802,10 @@
     "authorType": "Organization",
     "slug": "kindred-stars-vs-nuit",
     "kind": "comparison",
-    "title": "Kindred Stars vs NUiT: comparing two astrology dating experiences",
-    "seoTitle": "Kindred Stars vs NUiT | Astrology Dating Apps",
-    "seoDescription": "Compare NUiT and Kindred Stars on astrology features, approximate matching scores, dating or friendship goals and practical availability.",
-    "summary": "NUiT describes natal chart exploration, several types of compatibility, and dating or friendship connections. Kindred Stars focuses on web-based dating discovery with a sign-based score and compatibility breakdown. These are different product scopes; neither technology can establish the probability of a successful relationship.",
+    "title": "Kindred Stars vs NUiT: features and service transition",
+    "seoTitle": "Kindred Stars vs NUiT | Features and Service Transition",
+    "seoDescription": "NUiT announced a service transition. Compare its historical astrology features with Kindred Stars, a web-based dating option.",
+    "summary": "NUiT announced that its current dating app will be discontinued while it rebuilds. Its historical features include natal chart exploration and a range of connection types. Kindred Stars offers web-based dating discovery and sign-based compatibility breakdowns; neither technology predicts relationship success.",
     "statId": "single-looking",
     "appIds": [
       "nuit",
@@ -808,7 +820,7 @@
       {
         "heading": "Two different approaches to astrology features",
         "paragraphs": [
-          "NUiT's official descriptions highlight personalized astrological information, birth chart placements and compatibility themes that include different kinds of connection. This may be interesting if you actively enjoy learning astrology and want to use a dedicated astrology experience alongside meeting other people. Its materials also describe features for exploring relationships beyond a single dating goal.",
+          "NUiT’s official transition notice announces that the current app will be discontinued as the team rebuilds. Its historical descriptions highlighted personalized chart information, birth chart placements and several kinds of connections. Those descriptions do not establish current availability. Check the official notice for updates before choosing an alternative.",
           "Kindred Stars is a web-based dating experience. Its current discovery engine ranks eligible profiles using a numerical score derived from heuristic sign pairings, elements, modalities and textual trait descriptions. It offers a narrower model of astrology for conversation. We do not claim a complete astronomical ephemeris, independently validated romantic prediction or better chart accuracy than another product."
         ]
       },
@@ -822,14 +834,14 @@
       {
         "heading": "Which experience fits your dating intention?",
         "paragraphs": [
-          "For people who want a chart-learning experience or several types of personal connections, NUiT's documented feature set may be appealing. For people who mainly want to browse dating profiles on a website and start a conversation using astrological themes, Kindred Stars may be worth trying. Your preference may also depend on device access, local availability, current pricing and the people you encounter.",
+          "For people who wanted NUiT’s chart-learning experience, historical features like natal chart placements and several kinds of connection may still be useful criteria when comparing substitutes. For people mainly looking to browse dating profiles on the web and use astrology as a conversation starter, Kindred Stars may be worth trying. Compare access, local activity, pricing and the people you encounter.",
           "A useful first step is to decide whether you want friendship, dates, a long-term relationship or another type of connection. Then communicate that goal explicitly. Do not rely on the category of an application to speak for every person who uses it. Neither a high number nor shared enthusiasm for astrology establishes the other person's intentions; listen to what they tell you."
         ]
       },
       {
         "heading": "Compare actual product access and personal privacy",
         "paragraphs": [
-          "The two services are not identical and their features may change. Check their official pages for current subscription terms and availability. Kindred Stars has a free option and an optional paid plan; confirm exactly what is included before subscribing. We do not claim an independent price advantage because a current offer on one service may not be available to every user.",
+          "Check NUiT’s transition notice before relying on its historical features, and review any instructions it gives for saving content or contacts. Kindred Stars has a free option and an optional paid plan; confirm exactly what is included before subscribing. We do not claim a price advantage or offer a migration of NUiT accounts.",
           "Birth time and birthplace can be personal information, so check the privacy policy and visibility settings before entering details. You should be able to choose how much you share in a conversation. Meet new people in public places, use your own judgment and report inappropriate behavior. This article is published by Kindred Stars, not an independent app-testing organization; we use product descriptions and our known implementation to explain distinctions without inventing user counts, ratings or success statistics."
         ]
       }
@@ -837,7 +849,7 @@
     "faq": [
       {
         "question": "Is NUiT the same as Kindred Stars?",
-        "answer": "No. NUiT documents a broader natal chart and connection experience. Kindred Stars is a web dating service with a sign-based compatibility heuristic."
+        "answer": "No. NUiT documented a broader natal chart experience and has announced the discontinuation of its current app while rebuilding. Kindred Stars is a separate web service with a sign-based compatibility heuristic. It is not affiliated with NUiT."
       },
       {
         "question": "Can I compare the scores directly?",
@@ -846,9 +858,15 @@
       {
         "question": "Which has more members in my city?",
         "answer": "We have no verified comparative active-user counts by city. Try the free experience where available and assess relevant local profiles."
+      },
+      {
+        "question": "Is NUiT shutting down permanently?",
+        "answer": "Its own notice says the current dating app will be discontinued while the team rebuilds. It communicates a planned new experience, not a verified permanent shutdown or a confirmed relaunch date."
       }
     ],
     "related": [
+      "/nuit-alternatives",
+      "/tools/zodiac-compatibility-calculator",
       "/best-astrology-dating-apps",
       "/guides/how-kindred-stars-matching-works",
       "/guides/birth-chart-compatibility",
@@ -859,6 +877,14 @@
       {
         "name": "Helgertz and Scott (2020) — longitudinal study of astrological marriage and divorce predictions",
         "url": "https://link.springer.com/article/10.1186/s41118-020-00103-5"
+      },
+      {
+        "name": "NUiT — official service transition notice",
+        "url": "https://nuitapp.com/cosmic-connection-blog/nuit-transition-news/"
+      },
+      {
+        "name": "NUiT — historical product description",
+        "url": "https://nuitapp.com/about/"
       }
     ]
   },
@@ -942,6 +968,103 @@
       {
         "name": "FTC — avoiding romance scams",
         "url": "https://consumer.ftc.gov/consumer-alerts/2025/02/looking-love-watch-out-scammers"
+      }
+    ]
+  },
+  {
+    "publishedAt": "2026-12-30",
+    "lastmod": "2026-12-30",
+    "author": "Kindred Stars",
+    "authorType": "Organization",
+    "slug": "nuit-alternatives",
+    "kind": "listicle",
+    "title": "NUiT alternatives: astrology dating options after its announced service transition",
+    "seoTitle": "NUiT Alternatives | Astrology Dating Apps & Free Calculator",
+    "seoDescription": "NUiT announced a transition. Compare alternatives including Kindred Stars, Stars Align and Hinge, and try a free zodiac compatibility calculator.",
+    "summary": "NUiT’s official announcement says it is discontinuing its current dating app while rebuilding the experience. If you are looking for a NUiT alternative, Kindred Stars offers web-based astrology-themed dating, Stars Align describes an astrology-focused beta, and Hinge offers general dating with prompt-based profiles. For free sun-sign exploration without an account, use the Kindred Stars zodiac compatibility calculator. Kindred Stars publishes this guide and is not affiliated with NUiT.",
+    "statId": "positive-experiences",
+    "appIds": [
+      "stars-align",
+      "hinge",
+      "kindred-stars",
+      "nuit"
+    ],
+    "tags": [
+      "astrology",
+      "nuit-alternative",
+      "app-comparison",
+      "kindred-stars"
+    ],
+    "sections": [
+      {
+        "heading": "What happened to NUiT?",
+        "paragraphs": [
+          "NUiT announced a transition away from its current dating app as it works on a redesigned experience. Its official notice asks users to save content or contacts they want to keep, and to follow updates about the new experience. The announcement does not establish a permanent shutdown or a relaunch date. Before relying on the availability of any past features, read the original announcement and check for subsequent updates.",
+          "If you are switching from NUiT, make a distinction between two needs: meeting people who enjoy astrology and looking up chart compatibility. Your next dating service does not necessarily need to combine both. You can also use a separate free astrology tool while meeting people through an app with the discovery style you prefer. Do not assume that a new dating platform can import contacts, messages, matches or chart data from the old service. Kindred Stars is independently operated and has no NUiT transfer feature."
+        ]
+      },
+      {
+        "heading": "Kindred Stars: web-based astrology dating and a free calculator",
+        "paragraphs": [
+          "Kindred Stars is a web-based dating option for people who like astrology as a conversational framework. It offers profiles, discovery, matching and messaging alongside interpretive compatibility scores. Its current app matching engine uses sign-based heuristics rather than a precise full planetary chart calculation. The local dating pool is not independently verified, so new users should explore the free option and see whether relevant profiles are available before paying for a subscription.",
+          "You can first use the public zodiac compatibility calculator without creating a dating profile. Select two sun signs and it computes a symbolic score using element, modality and sign-wheel spacing. We publish the formula and the complete pair matrix; none of the numbers measures a likelihood of love or predicts what another person will do. The public calculator is a simpler separate tool, not a reproduction of NUiT’s scores or a replacement for full natal chart calculation."
+        ]
+      },
+      {
+        "heading": "Other alternatives: Stars Align and general dating apps",
+        "paragraphs": [
+          "Stars Align describes an astrology-focused experience and invites visitors to join its beta. Its feature description emphasizes personal chart insights and alignment between two people. Check the current beta and regional access before committing. It may be a relevant option for someone who enjoys discussing a chart with another person, but a public product description does not verify local user activity or access for every visitor.",
+          "If finding a date is the primary goal, Hinge is a different option rather than an astrology-specific replacement. Its documented prompt-led profile experience can help you learn someone’s interests before messaging. You could use a separate calculator for entertainment and discuss astrology if both people are interested. Do not treat a shared interest as consent or an assurance of compatible intentions."
+        ]
+      },
+      {
+        "heading": "How to choose a replacement thoughtfully",
+        "paragraphs": [
+          "Start by clarifying your intended relationship and which features matter: an active nearby dating community, a chart-learning experience, privacy controls, messaging, friendship or a way to begin a deeper conversation. Review the real free experience, see what the product actually calculates, and check billing terms. No alternative can promise the same community or product experience as NUiT, and we do not have comparable independent success rates or regional active-user counts.",
+          "If you are considering an astrology-based dating service, never share more birth information than you are comfortable sharing. Use scores as ideas for conversation rather than reasons to make decisions about another person. Discuss intentions, meet in safe public surroundings, and focus on respect, communication and actual actions. These are more informative about a relationship than any symbolic pairing number."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is a good alternative to NUiT?",
+        "answer": "Kindred Stars is a web-based option for astrology-themed dating; Stars Align describes an astrology-focused beta. Hinge is a general prompt-led dating option. Which works for you depends on actual access, features and local community."
+      },
+      {
+        "question": "Is NUiT permanently gone?",
+        "answer": "NUiT announced discontinuation of its current dating app while rebuilding. Its official statement is a service transition, not a confirmed permanent shutdown."
+      },
+      {
+        "question": "Can I use Kindred Stars without entering birth information?",
+        "answer": "The free public zodiac calculator uses two selected sun signs and does not require an account or birth date. The dating product is separate and has its own onboarding and privacy policy."
+      },
+      {
+        "question": "Can I import my NUiT account into Kindred Stars?",
+        "answer": "No. Kindred Stars is a separate service, is not affiliated with NUiT and does not provide a migration tool."
+      }
+    ],
+    "related": [
+      "/tools/zodiac-compatibility-calculator",
+      "/research/zodiac-compatibility-methodology",
+      "/best-astrology-dating-apps",
+      "/vs/kindred-stars-vs-nuit",
+      "/guides/how-kindred-stars-matching-works",
+      "/tools/which-dating-app-quiz",
+      "/pricing",
+      "/safety"
+    ],
+    "sources": [
+      {
+        "name": "NUiT — official service transition announcement",
+        "url": "https://nuitapp.com/cosmic-connection-blog/nuit-transition-news/"
+      },
+      {
+        "name": "NUiT — historical product description",
+        "url": "https://nuitapp.com/about/"
+      },
+      {
+        "name": "Kindred Stars — free public scoring method",
+        "url": "https://www.kindredstars.org/research/zodiac-compatibility-methodology"
       }
     ]
   }
