@@ -24,7 +24,12 @@ const nextConfig: NextConfig = {
   },
 
   async headers() {
+    const privateRoutes = ["api", "admin", "discover", "matches", "messages", "astrology", "profile", "chat", "onboarding", "login", "signup", "forgot-password", "reset-password", "uploads"];
     return [
+      ...privateRoutes.map((route) => ({
+        source: `/${route}/:path*`,
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
+      })),
       {
         source: "/:path*",
         headers: [

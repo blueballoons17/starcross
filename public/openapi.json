@@ -1,0 +1,51 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Kindred Stars public information",
+    "version": "1.0.0",
+    "description": "Read-only public discovery documents."
+  },
+  "servers": [
+    {
+      "url": "https://www.kindredstars.org"
+    }
+  ],
+  "paths": {
+    "/llms.txt": {
+      "get": {
+        "operationId": "getPublicPageIndex",
+        "summary": "Public page directory",
+        "responses": {
+          "200": {
+            "description": "Markdown-formatted plain text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getPublicPageSummaries",
+        "summary": "Reviewed public page summaries",
+        "responses": {
+          "200": {
+            "description": "Markdown-formatted plain text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
