@@ -1,3 +1,4 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
 import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter, H2, H3, P } from "@/components/ui/legal-page-layout";
@@ -5,10 +6,7 @@ import { LegalHeader, LegalFooter, H2, H3, P } from "@/components/ui/legal-page-
 export const dynamic = "force-static";
 export const revalidate = 86400;
 
-export const metadata = {
-  title: "Safety Resources | Kindred Stars",
-  description: "External organisations and helplines for safety and support.",
-};
+export function generateMetadata() { return publicMetadata("/safety/resources"); }
 
 const SAFETY_NAV = [
   { href: "/safety",           label: "Safety Tips",      active: false },

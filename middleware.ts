@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getToken } from "next-auth/jwt";
+import publicPages from "./content/public-pages.json";
+
+const indexablePaths = new Set(publicPages.map((page) => page.path));
 
 // Routes that require login (but NOT a paid subscription — free tier can access these)
 const PROTECTED_ROUTES = ["/discover", "/matches", "/messages", "/astrology", "/profile", "/chat"];
@@ -18,6 +21,14 @@ function isPublic(pathname: string): boolean {
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+  // Only canonicalize explicitly indexed marketing paths. Never modify account IDs,
+  // API requests, asset URLs, case-sensitive checkout parameters or auth tokens.
+  const lower = pathname.toLowerCase();
+  if (pathname !== lower && indexablePaths.has(lower) && (request.method === "GET" || request.method === "HEAD")) {
+    const url = request.nextUrl.clone();
+    url.pathname = lower;
+    return NextResponse.redirect(url, 301);
+  }
 
   // Let public routes and API routes through
   if (isPublic(pathname)) return NextResponse.next();
@@ -41,12 +52,5 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: [
-    "/discover/:path*",
-    "/matches/:path*",
-    "/messages/:path*",
-    "/astrology/:path*",
-    "/profile/:path*",
-    "/chat/:path*",
-  ],
+  matcher: ["/((?!api/|_next/|.*\\.).*)"],
 };

@@ -1,3 +1,4 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
 import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter } from "@/components/ui/legal-page-layout";
@@ -5,10 +6,7 @@ import { LegalHeader, LegalFooter } from "@/components/ui/legal-page-layout";
 export const dynamic = "force-static";
 export const revalidate = 86400;
 
-export const metadata = {
-  title: "Cookie Policy | Kindred Stars",
-  description: "How Kindred Stars uses cookies and similar technologies.",
-};
+export function generateMetadata() { return publicMetadata("/cookies"); }
 
 const LAST_UPDATED = "May 30, 2025";
 

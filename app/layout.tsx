@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { brand } from "@/lib/discovery/brand.mjs";
 import { Inter, Playfair_Display, Cinzel } from "next/font/google";
 import "./globals.css";
 import { SessionProvider } from "@/components/SessionProvider";
@@ -21,8 +22,9 @@ const cinzel = Cinzel({
 });
 
 export const metadata: Metadata = {
-  title: "Kindred Stars | Find Your Cosmic Counterpart",
-  description: "An astrology-based compatibility platform. Discover meaningful connections through celestial alignment.",
+  metadataBase: new URL(brand.origin),
+  title: "Kindred Stars | Astrology-Based Dating & Compatibility",
+  description: "Explore astrology-based dating, discover profiles and use compatibility insights to start conversations with Kindred Stars.",
   openGraph: {
     title: "Kindred Stars | Find Your Cosmic Counterpart",
     description: "Discover meaningful connections through celestial alignment.",

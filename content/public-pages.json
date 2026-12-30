@@ -7,7 +7,9 @@
     "description": "Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.",
     "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign synastry, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
     "lastmod": "2026-12-30",
-    "contentSource": "components/marketing/HomePage.tsx"
+    "contentSource": "components/marketing/HomePage.tsx",
+    "seoTitle": "Kindred Stars | Astrology-Based Dating & Compatibility",
+    "seoDescription": "Explore astrology-based dating, discover profiles and use compatibility insights to start conversations with Kindred Stars."
   },
   {
     "path": "/pricing",
@@ -17,7 +19,9 @@
     "description": "Compare the free experience with the Kindred Stars+ subscription and see current subscription details.",
     "markdown": "Kindred Stars offers a free option and an optional Kindred Stars+ subscription. The pricing page describes paid access to unlimited swipes, messaging all matches, the full synastry chart, deeper compatibility breakdowns, seeing likes, and priority profile visibility. Consult the live pricing page for the current price, billing terms and available features. The subscription is optional; a compatibility score is not a guarantee of relationship outcomes.",
     "lastmod": "2026-12-30",
-    "contentSource": "components/marketing/PricingContent.tsx"
+    "contentSource": "components/marketing/PricingContent.tsx",
+    "seoTitle": "Kindred Stars Pricing | Free and Kindred Stars+",
+    "seoDescription": "Explore Kindred Stars' free dating experience and optional Kindred Stars+ subscription, including features and current pricing."
   },
   {
     "path": "/safety",
@@ -26,7 +30,9 @@
     "source": "app/safety/page.tsx",
     "description": "Practical safety guidance for connecting with people online and meeting in person.",
     "markdown": "Before meeting someone, never send money or share financial details, consider a phone or video call, and tell someone you trust about your plans. Meet in a public location, arrange independent transportation and leave if you feel uncomfortable. Respect boundaries and report concerning behaviour. See the safety page for the full guidance and links to reporting and support.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online Dating Safety Tips | Kindred Stars",
+    "seoDescription": "Practical guidance for meeting people online, avoiding scams, planning first dates safely and respecting boundaries."
   },
   {
     "path": "/safety/features",
@@ -35,7 +41,9 @@
     "source": "app/safety/features/page.tsx",
     "description": "Kindred Stars' published information about safety controls, blocking, reporting and visibility.",
     "markdown": "The safety features page describes privacy and visibility controls, blocking, reporting, and unmatching. Review the live page and the in-app controls for details. No dating platform can guarantee another person's identity or behaviour.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating Safety Features | Kindred Stars",
+    "seoDescription": "Learn about Kindred Stars' published privacy controls, blocking, reporting, and profile visibility options."
   },
   {
     "path": "/safety/reporting",
@@ -44,7 +52,9 @@
     "source": "app/safety/reporting/page.tsx",
     "description": "How to report suspected scams, harassment, fake profiles and other violations.",
     "markdown": "Use the report option in the platform to flag concerning behaviour, choose a reason and submit relevant context. The reporting page describes the process, types of concerns and available contact information. If you face immediate danger, contact local emergency services.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Report Dating Safety Concerns | Kindred Stars",
+    "seoDescription": "Learn how to report concerns such as harassment, scams and suspected fake profiles on Kindred Stars."
   },
   {
     "path": "/safety/resources",
@@ -53,7 +63,9 @@
     "source": "app/safety/resources/page.tsx",
     "description": "External organisations and resources for safety and support.",
     "markdown": "The safety resources page links to external organisations that provide support for abuse, fraud and other safety concerns. Visit the original page for the current directory and details.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online Dating Safety Resources | Kindred Stars",
+    "seoDescription": "Find the Kindred Stars directory of external organizations and resources for dating safety, abuse and fraud support."
   },
   {
     "path": "/privacy",
@@ -62,7 +74,9 @@
     "source": "app/privacy/page.tsx",
     "description": "Read Kindred Stars' policy on information collection, use, sharing and privacy rights.",
     "markdown": "The privacy policy explains how information is handled, including account information and birth data used to generate astrological profiles and compatibility metrics. Read the complete current policy at its canonical page; this summary does not replace it.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Privacy Policy | Kindred Stars",
+    "seoDescription": "Learn how Kindred Stars handles account information, birth data, compatibility insights and your privacy choices."
   },
   {
     "path": "/terms",
@@ -71,7 +85,9 @@
     "source": "app/terms/page.tsx",
     "description": "Kindred Stars' service terms, eligibility, subscriptions and astrology disclaimer.",
     "markdown": "The terms of service govern the use of Kindred Stars and explain eligibility, acceptable conduct, subscriptions and legal conditions. Astrological interpretations are entertainment and self-reflection, not scientifically validated relationship predictions. Read the complete current terms at their canonical page.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Terms of Service | Kindred Stars",
+    "seoDescription": "Read Kindred Stars' terms, eligibility, subscription conditions and limitations of astrology-based compatibility."
   },
   {
     "path": "/cookies",
@@ -80,6 +96,8 @@
     "source": "app/cookies/page.tsx",
     "description": "Information about cookies and similar technologies used by Kindred Stars.",
     "markdown": "Read the cookie policy for details of cookies and similar technologies, their purposes and available choices. The original policy is authoritative.",
-    "lastmod": "2026-06-09"
+    "lastmod": "2026-12-30",
+    "seoTitle": "Cookie Policy | Kindred Stars",
+    "seoDescription": "Read how Kindred Stars uses cookies and similar technologies, and learn about available privacy choices."
   }
 ]

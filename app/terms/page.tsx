@@ -1,13 +1,11 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
 import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import { LegalHeader, LegalFooter, H2, H3, P, UL } from "@/components/ui/legal-page-layout";
 
 export const dynamic = "force-static";
 export const revalidate = 86400;
 
-export const metadata = {
-  title: "Terms of Service | Kindred Stars",
-  description: "The terms and conditions governing your use of Kindred Stars.",
-};
+export function generateMetadata() { return publicMetadata("/terms"); }
 
 const LAST_UPDATED = "June 2, 2026";
 const EMAIL = "admin.kindredstars@gmail.com";

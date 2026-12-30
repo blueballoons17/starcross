@@ -9,6 +9,7 @@ const groups = ["Core", "Comparisons", "Cities", "Guides", "Research", "Listicle
 const reserved = /^\/(api|admin|discover|matches|messages|astrology|profile|chat|onboarding|login|signup|forgot-password|reset-password|uploads)(\/|$)/;
 const paths = new Set();
 const titles = new Set();
+const seoTitles = new Set();
 for (const page of pages) {
   if (!/^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*)?$/.test(page.path) || reserved.test(page.path) || paths.has(page.path)) {
     throw new Error("Invalid, private or duplicate discovery path: " + page.path);
@@ -19,6 +20,8 @@ for (const page of pages) {
     throw new Error("Incomplete or missing public page: " + page.path);
   }
   if (titles.has(page.title) || !/^\d{4}-\d{2}-\d{2}$/.test(page.lastmod) || !Number.isFinite(Date.parse(page.lastmod)) || new Date(page.lastmod).toISOString().slice(0, 10) !== page.lastmod || Date.parse(page.lastmod) > Date.now()) throw new Error("Duplicate title or invalid lastmod: " + page.path);
+  if (!page.seoTitle || page.seoTitle.length > 70 || seoTitles.has(page.seoTitle) || !page.seoDescription || page.seoDescription.length > 155) throw new Error("Missing, duplicate or too-long metadata: " + page.path);
+  seoTitles.add(page.seoTitle);
   paths.add(page.path);
   titles.add(page.title);
 }

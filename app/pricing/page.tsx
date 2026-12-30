@@ -1,3 +1,4 @@
+import { publicMetadata } from "@/lib/discovery/metadata";
 import { Suspense } from "react";
 import Link from "next/link";
 import PricingContent from "@/components/marketing/PricingContent";
@@ -26,6 +27,8 @@ function PricingFallback() {
     </main>
   );
 }
+
+export function generateMetadata() { return publicMetadata("/pricing"); }
 
 export default function Page() {
   return <Suspense fallback={<PricingFallback />}><PricingContent /></Suspense>;

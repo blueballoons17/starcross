@@ -15,6 +15,13 @@ const nextConfig: NextConfig = {
   experimental: {},
   async redirects() {
     return [
+      // Canonicalize the apex domain, without redirecting Vercel preview hosts.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "kindredstars\\.org" }],
+        destination: "https://www.kindredstars.org/:path*",
+        permanent: true,
+      },
       // Force HTTPS — redirect http://kindredstars.org → https://www.kindredstars.org
       {
         source: "/:path*",
