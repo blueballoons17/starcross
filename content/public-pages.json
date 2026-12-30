@@ -6,7 +6,8 @@
     "source": "app/page.tsx",
     "description": "Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.",
     "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign synastry, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
-    "lastmod": "2026-06-11"
+    "lastmod": "2026-12-30",
+    "contentSource": "components/marketing/HomePage.tsx"
   },
   {
     "path": "/pricing",
@@ -15,7 +16,8 @@
     "source": "app/pricing/page.tsx",
     "description": "Compare the free experience with the Kindred Stars+ subscription and see current subscription details.",
     "markdown": "Kindred Stars offers a free option and an optional Kindred Stars+ subscription. The pricing page describes paid access to unlimited swipes, messaging all matches, the full synastry chart, deeper compatibility breakdowns, seeing likes, and priority profile visibility. Consult the live pricing page for the current price, billing terms and available features. The subscription is optional; a compatibility score is not a guarantee of relationship outcomes.",
-    "lastmod": "2026-06-11"
+    "lastmod": "2026-12-30",
+    "contentSource": "components/marketing/PricingContent.tsx"
   },
   {
     "path": "/safety",

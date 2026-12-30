@@ -19,7 +19,7 @@ try {
   process.exit(0);
 }
 const old = new Map(previous.map(page => [page.path, page]));
-const paths = publicPages.filter(page => changed.has(page.source) || !old.has(page.path) ||
+const paths = publicPages.filter(page => changed.has(page.source) || changed.has(page.contentSource) || !old.has(page.path) ||
   page.lastmod !== old.get(page.path).lastmod || page.markdown !== old.get(page.path).markdown).map(page => page.path);
 if (!paths.length) {
   console.log("No new or changed public pages.");

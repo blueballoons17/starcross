@@ -2,6 +2,9 @@ import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter, H2, H3, P, UL } from "@/components/ui/legal-page-layout";
 
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
 export const metadata = {
   title: "Reporting | Kindred Stars",
   description: "How to report unsafe behaviour, scams, or policy violations on Kindred Stars.",
