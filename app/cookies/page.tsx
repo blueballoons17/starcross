@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import Link from "next/link";
 import { LegalHeader, LegalFooter } from "@/components/ui/legal-page-layout";
 
@@ -25,6 +26,7 @@ export default function CookiesPage() {
       <LegalHeader />
 
       <main className="max-w-3xl mx-auto px-6 py-16">
+        <Breadcrumbs items={[{"name":"Home","path":"/"},{"name":"Cookie policy","path":"/cookies"}]} className="text-stone-500 mb-8" />
         <div className="mb-12">
           <p className="text-xs uppercase tracking-widest text-stone-400 mb-3">Legal</p>
           <h1 className="font-serif text-4xl font-semibold text-stone-900 mb-3">Cookie Policy</h1>

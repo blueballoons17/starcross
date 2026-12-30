@@ -9,7 +9,7 @@
     "lint": "eslint",
     "discovery:generate": "node scripts/generate-discovery.mjs",
     "discovery:check": "node scripts/generate-discovery.mjs --check",
-    "discovery:test": "node --test scripts/discovery.test.mjs"
+    "discovery:test": "node --test scripts/discovery.test.mjs scripts/schema.test.mjs"
   },
   "prisma": {
     "seed": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' prisma/seed.ts"

@@ -2,6 +2,7 @@
 
 import { Suspense, useState, useEffect } from "react";
 import Link from "next/link";
+import { Breadcrumbs } from "@/components/discovery/Breadcrumbs";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useSession } from "next-auth/react";
 import { Check } from "lucide-react";
@@ -138,6 +139,7 @@ function PricingContent() {
 
       <main className="relative z-[1] flex-1 flex items-center justify-center pt-24 pb-20 px-4">
         <div className="w-full max-w-2xl">
+          <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: "Pricing", path: "/pricing" }]} className="text-stone-400 mb-8" />
 
           {/* Heading */}
           <div className="text-center mb-10">

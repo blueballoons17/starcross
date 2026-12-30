@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SoftwareApplicationSchema } from "@/components/schema";
 import { motion, useInView, AnimatePresence, useScroll, useTransform, useSpring } from "framer-motion";
 import { ArrowRight, Heart, Sparkles, Moon } from "lucide-react";
 import dynamic from "next/dynamic";
@@ -320,6 +321,7 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-[#FAF8F4]">
+      <SoftwareApplicationSchema />
 
       {/* ── Fixed header ─────────────────────────────────────────────────── */}
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/[0.07] bg-[#07091f]/80 backdrop-blur-md" style={{ transform: "translateZ(0)", willChange: "transform" }}>
