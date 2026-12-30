@@ -1,0 +1,64 @@
+[
+  {
+    "id": "hinge",
+    "name": "Hinge",
+    "url": "https://hinge.co/",
+    "bestFor": "Prompt-led profiles and relationship-oriented dating",
+    "price": "Free tier; optional paid tiers",
+    "source": "https://help.hinge.co/hc/en-us/articles/26845979318803-What-is-Hinge",
+    "priceSource": "https://help.hinge.co/hc/en-us/articles/360010947994-Is-Hinge-free",
+    "strength": "Likes and comments can target a specific part of a profile.",
+    "tradeoff": "Free likes are limited; the quality of suggestions depends on the local pool."
+  },
+  {
+    "id": "bumble",
+    "name": "Bumble",
+    "url": "https://bumble.com/",
+    "bestFor": "People who prefer mutual opening messages",
+    "price": "Check current in-app plans",
+    "source": "https://support.bumble.com/hc/en-us/articles/36679912947229-How-conversations-start-on-Bumble",
+    "strength": "Its August 2026 help documentation describes both matches sending an opening message.",
+    "tradeoff": "The documented opening-message window can expire; features can vary."
+  },
+  {
+    "id": "coffee-meets-bagel",
+    "name": "Coffee Meets Bagel",
+    "url": "https://coffeemeetsbagel.com/",
+    "bestFor": "A smaller set of suggestions each day",
+    "price": "Free core features; optional paid features",
+    "source": "https://help.ww.coffeemeetsbagel.com/hc/en-us/articles/33782916143635-About-Coffee-Meets-Bagel",
+    "strength": "Daily suggested profiles can make browsing less open-ended.",
+    "tradeoff": "A curated pool may feel limited in a smaller market."
+  },
+  {
+    "id": "kindred-stars",
+    "name": "Kindred Stars",
+    "url": "https://www.kindredstars.org/",
+    "bestFor": "People interested in astrology as a conversation starter",
+    "price": "Free option; Kindred Stars+ $14.99/month as listed",
+    "source": "https://www.kindredstars.org/",
+    "priceSource": "https://www.kindredstars.org/pricing",
+    "strength": "Compatibility breakdowns offer a themed starting point for discussion.",
+    "tradeoff": "Local activity is not independently verified; astrology does not predict relationship outcomes."
+  },
+  {
+    "id": "tinder",
+    "name": "Tinder",
+    "url": "https://tinder.com/",
+    "bestFor": "Swipe-based discovery with flexible dating goals",
+    "price": "Free tier; optional paid tiers",
+    "source": "https://www.help.tinder.com/hc/en-us/articles/115004647686-Tinder-Overview",
+    "strength": "Simple like-and-match interaction and a widely available service.",
+    "tradeoff": "Users pursue different goals, so clarify what you want early."
+  },
+  {
+    "id": "the-league",
+    "name": "The League",
+    "url": "https://www.theleague.com/join/",
+    "bestFor": "People seeking a career- and education-oriented community",
+    "price": "Check current access and membership terms",
+    "source": "https://www.theleague.com/join/",
+    "strength": "Positioned around ambition and curated prospects.",
+    "tradeoff": "The focus and suggested pool may be narrower; verify access and prices first."
+  }
+]

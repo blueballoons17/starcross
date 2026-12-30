@@ -99,5 +99,27 @@
     "lastmod": "2026-12-30",
     "seoTitle": "Cookie Policy | Kindred Stars",
     "seoDescription": "Read how Kindred Stars uses cookies and similar technologies, and learn about available privacy choices."
+  },
+  {
+    "path": "/guides",
+    "title": "Dating guides",
+    "group": "Guides",
+    "source": "app/guides/page.tsx",
+    "description": "Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.",
+    "seoTitle": "Dating Guides | Kindred Stars",
+    "seoDescription": "Practical advice for adult daters: how to start dating, choose an app, create a profile and arrange safer first dates.",
+    "markdown": "Browse dating guides and comparisons for adults. Our guides focus on realistic steps, safety and mutual respect; astrology is optional entertainment. [Start dating online](/guides/how-to-start-online-dating) · [Compare apps](/best-dating-apps-2026).",
+    "lastmod": "2026-12-30"
+  },
+  {
+    "path": "/vs",
+    "title": "Dating app comparisons",
+    "group": "Comparisons",
+    "source": "app/vs/page.tsx",
+    "description": "Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.",
+    "seoTitle": "Dating App Comparisons | Kindred Stars",
+    "seoDescription": "Compare dating apps by actual features, pricing structure and dating goals. Find published sources and practical trade-offs.",
+    "markdown": "Browse feature-based dating app comparisons published by Kindred Stars. We disclose our affiliation, use current product documentation and do not assert unverified success rates. [Hinge vs Bumble](/vs/hinge-vs-bumble) · [Compare six dating apps](/best-dating-apps-2026).",
+    "lastmod": "2026-12-30"
   }
 ]

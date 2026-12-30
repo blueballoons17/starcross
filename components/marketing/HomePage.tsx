@@ -943,6 +943,16 @@ export default function HomePage() {
                 </ul>
               </div>
 
+              {/* Dating resources */}
+              <div>
+                <p className="text-stone-500 font-semibold uppercase tracking-[0.14em] mb-3">Dating resources</p>
+                <ul className="space-y-2.5">
+                  <li><Link href="/best-dating-apps-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Compare dating apps</Link></li>
+                  <li><Link href="/best-dating-apps-college-students-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Dating in college</Link></li>
+                  <li><Link href="/guides" className="text-stone-500 hover:text-stone-300 transition-colors">Dating guides</Link></li>
+                  <li><Link href="/vs" className="text-stone-500 hover:text-stone-300 transition-colors">App comparisons</Link></li>
+                </ul>
+              </div>
               {/* Company */}
               <div>
                 <p className="text-stone-500 font-semibold uppercase tracking-[0.14em] mb-3">Company</p>

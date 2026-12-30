@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { ORIGIN, publicPages } from "../lib/discovery/sitemaps.mjs";
+import { articlePath } from "../lib/discovery/catalog.mjs";
 
 const secret = process.env.INDEXNOW_WEBHOOK_SECRET;
 if (!secret || secret.length < 32) {
@@ -14,13 +15,18 @@ let changed = new Set();
 try {
   changed = new Set(git("diff", "--name-only", "HEAD^1", "HEAD").split("\n"));
   try { previous = JSON.parse(git("show", "HEAD^1:content/public-pages.json")); } catch {}
+  try { previous.push(...JSON.parse(git("show", "HEAD^1:content/editorial.json")).map(article => ({ path: articlePath(article), article }))); } catch {}
 } catch {
   console.log("Cannot identify prior commit; no automatic submission.");
   process.exit(0);
 }
 const old = new Map(previous.map(page => [page.path, page]));
-const paths = publicPages.filter(page => changed.has(page.source) || changed.has(page.contentSource) || !old.has(page.path) ||
-  page.lastmod !== old.get(page.path).lastmod || page.markdown !== old.get(page.path).markdown).map(page => page.path);
+const paths = publicPages.filter(page => {
+  const prior = old.get(page.path);
+  if (!prior || changed.has(page.source)) return true;
+  if (page.article) return JSON.stringify(page.article) !== JSON.stringify(prior.article) || changed.has("content/apps.json") || changed.has("content/stats.json");
+  return changed.has(page.contentSource) || page.lastmod !== prior.lastmod || page.markdown !== prior.markdown;
+}).map(page => page.path);
 if (!paths.length) {
   console.log("No new or changed public pages.");
   process.exit(0);

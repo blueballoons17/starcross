@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getToken } from "next-auth/jwt";
-import publicPages from "./content/public-pages.json";
+import publicPaths from "./content/public-paths.json";
 
-const indexablePaths = new Set(publicPages.map((page) => page.path));
+const indexablePaths = new Set(publicPaths);
 
 // Routes that require login (but NOT a paid subscription — free tier can access these)
 const PROTECTED_ROUTES = ["/discover", "/matches", "/messages", "/astrology", "/profile", "/chat"];
