@@ -565,12 +565,12 @@ export default function HomePage() {
               {
                 n: "01",
                 title: "The birth chart",
-                body: "At the moment of birth, every planet occupied a specific degree of the zodiac. The natal chart records those positions. It doesn't determine fate, it describes the psychological landscape you came in with: the drives, needs, and patterns that show up repeatedly through your life.",
+                body: "At the moment of birth, every planet occupied a specific degree of the zodiac. The natal chart records those positions. Astrologers use the chart as a symbolic framework for discussing themes such as preferences and personal patterns. It does not determine personality or fate.",
               },
               {
                 n: "02",
                 title: "Synastry",
-                body: "Synastry is what happens when you overlay two people's charts. The question isn't just what signs they are, it's which of their planets make contact, and at what angle. A Sun-Moon conjunction creates instant emotional recognition. Saturn conjunct Venus creates a bond that feels meaningful but tests both people.",
+                body: "Synastry is what happens when you overlay two people's charts. The question isn't just what signs they are, it's which of their planets make contact, and at what angle. Traditional astrologers associate some conjunctions with emotional closeness or commitment; these are interpretations, not established effects.",
               },
               {
                 n: "03",
@@ -580,7 +580,7 @@ export default function HomePage() {
               {
                 n: "04",
                 title: "The houses",
-                body: "The 12 houses divide the chart into areas of life. The 7th house governs long-term partnership. The 5th governs romance and play. The 8th governs intimacy and deep bonding. Planets falling in these houses between two people's charts describe where the relationship will be most alive.",
+                body: "The 12 houses divide the chart into areas of life. The 7th house governs long-term partnership. The 5th governs romance and play. The 8th governs intimacy and deep bonding. Traditionally these houses provide symbolic themes for discussing connections; they are not predictions of relationship outcomes.",
               },
             ].map(({ n, title, body }, i) => (
               <motion.div
@@ -612,16 +612,14 @@ export default function HomePage() {
               How Kindred Stars reads the chart
             </h3>
             <p className="text-stone-300 text-sm leading-relaxed max-w-xl mb-12">
-              Sun-sign matching is where most apps stop. Kindred Stars starts there and goes further
-              calculating a full natal chart and scoring compatibility across the dimensions
-              that actually matter.
+              Kindred Stars uses sign-based attributes, elemental and modal categories, and interpretive descriptions to generate a compatibility score. The current chart inputs include approximations; the score is a conversation starter, not a prediction.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-14 gap-y-8 mb-12">
               {[
                 {
                   n: "01",
-                  title: "Full natal chart",
-                  desc: "Sun, Moon, Rising, Venus, and Mars positions calculated from your exact birth data.",
+                  title: "Astrology profile",
+                  desc: "Sun and Moon signs and an approximate Rising sign feed the current interpretive profile.",
                 },
                 {
                   n: "02",
@@ -651,7 +649,7 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row gap-4 items-start">
               <Link
-                href="/astrology"
+                href="/guides/birth-chart-compatibility"
                 className="inline-flex items-center gap-2 text-stone-400 hover:text-white text-sm transition-colors"
               >
                 Read the full astrology guide
@@ -659,10 +657,10 @@ export default function HomePage() {
               </Link>
               <span className="hidden sm:block text-stone-700 text-sm">·</span>
               <Link
-                href="/astrology#how-we-score"
+                href="/guides/how-kindred-stars-matching-works"
                 className="inline-flex items-center gap-2 text-stone-400 hover:text-white text-sm transition-colors"
               >
-                How we calculate the 0–100 score
+                How we interpret the compatibility score
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </div>
@@ -858,7 +856,7 @@ export default function HomePage() {
                 {[
                   "Unlimited swipes",
                   "Message all your matches",
-                  "Full synastry chart with planetary web",
+                  "Astrology-themed compatibility visualization",
                   "Deep compatibility breakdown",
                   "See who liked you",
                   "Priority profile visibility",
@@ -950,6 +948,10 @@ export default function HomePage() {
                   <li><Link href="/best-dating-apps-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Compare dating apps</Link></li>
                   <li><Link href="/best-dating-apps-college-students-2026" className="text-stone-500 hover:text-stone-300 transition-colors">Dating in college</Link></li>
                   <li><Link href="/guides" className="text-stone-500 hover:text-stone-300 transition-colors">Dating guides</Link></li>
+                  <li><Link href="/best-astrology-dating-apps" className="text-stone-500 hover:text-stone-300 transition-colors">Astrology dating apps</Link></li>
+                  <li><Link href="/best-dating-apps-for-serious-relationships" className="text-stone-500 hover:text-stone-300 transition-colors">Dating for relationships</Link></li>
+                  <li><Link href="/guides/how-kindred-stars-matching-works" className="text-stone-500 hover:text-stone-300 transition-colors">Matching methodology</Link></li>
+                  <li><Link href="/research" className="text-stone-500 hover:text-stone-300 transition-colors">Research and sources</Link></li>
                   <li><Link href="/vs" className="text-stone-500 hover:text-stone-300 transition-colors">App comparisons</Link></li>
                 </ul>
               </div>
@@ -1007,3 +1009,4 @@ export default function HomePage() {
     </div>
   );
 }
+

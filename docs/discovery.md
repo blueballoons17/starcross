@@ -62,3 +62,10 @@ RSS at /feed.xml, /feed/guides.xml, /feed/research.xml and /feed/changelog.xml; 
 
 Philadelphia pilot: reviewed city and three university source records, a city hub, and an original 500+ word local app guide. Census population is not app membership; no local member count is claimed.
 A manual GitHub Actions preview audit and Lighthouse configuration are ready. It checks selected real preview pages for Performance ≥90, Accessibility ≥95 and SEO 100. It is not a required PR gate yet: preview authentication and Lighthouse results must be verified first. No audit scores are claimed.
+
+## GEO launch: December 30, 2026
+Production foundation released, followed by six focused, evergreen articles: astrology-dating app comparison, birth chart compatibility, current Kindred Stars matching methodology, Kindred Stars vs Hinge, Kindred Stars vs NUiT, serious-relationship app selection. These are original, reviewed-source articles, not paid reviews or independent app testing. The methodology is based on current sign-profile/matching implementation and documents approximate ascendant inputs, rule-based features and lack of predictive validation. The public homepage links to the guide and does not assert an exact full birth chart.
+
+The 50-query sample now prioritizes relevant astrology and brand/comparison terms, without treating query counts as actual demand. The direct IndexNow workflow authenticates using the protocol's publicly hosted ownership key, waits for live `llms-full.txt` to match the exact release corpus, then submits only changed canonical URLs (or all reviewed URLs on explicit manual run). Successful notification is not guaranteed indexing or ranking.
+
+The next steps requiring account access are submission of sitemap.xml in Google Search Console and Bing Webmaster Tools, URL inspection, and ongoing indexing/citation reporting. Google's Search AI features are rooted in Search indexing; Google-Extended is a separate control. OpenAI uses OAI-SearchBot for search discovery. Search Console data and AI citation measurements should not be conflated with bot traffic counts.

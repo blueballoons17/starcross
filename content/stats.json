@@ -43,5 +43,59 @@
     "source": "https://www.census.gov/quickfacts/philadelphiacitypennsylvania",
     "publishedAt": "2026-05-14",
     "publisher": "U.S. Census Bureau"
+  },
+  {
+    "id": "astrology-or-divination",
+    "label": "30%",
+    "statement": "In Pew Research Center’s October 2024 survey, 30% of U.S. adults reported consulting astrology or horoscopes, tarot cards, or a fortune teller at least annually.",
+    "context": "This combines several practices and is not the share of people using astrology dating apps. The survey included 9,593 U.S. adults and was published May 2025.",
+    "source": "https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/",
+    "publishedAt": "2025-05-21",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "astrology-belief",
+    "label": "27%",
+    "statement": "Twenty-seven percent of U.S. adults in Pew’s October 2024 survey reported believing in astrology.",
+    "context": "This measures belief in astrology, not its scientific validity, dating preferences, or the user base of any dating app.",
+    "source": "https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/",
+    "publishedAt": "2025-05-21",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "major-decision-reliance",
+    "label": "1%",
+    "statement": "One percent of U.S. adults said they rely a lot on what they learn from astrology, tarot cards or fortune tellers when making major decisions, in Pew’s October 2024 survey.",
+    "context": "These practices are grouped together. The result does not establish predictive accuracy or what people should do.",
+    "source": "https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/",
+    "publishedAt": "2025-05-21",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "paid-dating",
+    "label": "35%",
+    "statement": "Thirty-five percent of U.S. adults who had ever used online dating said they had paid for an app, site or extra features in Pew’s July 2022 survey.",
+    "context": "This is a lifetime payment measure, not a conversion rate or evidence that paying improves relationship outcomes.",
+    "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "partner-easier",
+    "label": "42%",
+    "statement": "In Pew’s July 2022 survey, 42% of U.S. adults said dating platforms had made it at least a little easier to find a spouse or long-term partner.",
+    "context": "This is a perception reported by adults, not a measured increase in successful relationships or a ranking of individual platforms.",
+    "source": "https://www.pewresearch.org/internet/2023/02/02/americans-views-on-online-dating/",
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "single-looking",
+    "label": "45%",
+    "statement": "Among U.S. adults who were single and looking for dates or a committed relationship in Pew’s July 2022 survey, 45% had used a dating platform in the preceding year.",
+    "context": "The denominator is single adults who were actively looking, not all single adults. The survey does not tell us which app works best for any individual.",
+    "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
   }
 ]

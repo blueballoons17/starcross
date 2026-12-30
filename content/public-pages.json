@@ -5,7 +5,7 @@
     "group": "Core",
     "source": "app/page.tsx",
     "description": "Kindred Stars is an astrology-based dating platform for exploring compatibility and meeting people. Its matching experience uses birth-chart information and compatibility scores as conversation starters, not scientifically validated predictions of relationships.",
-    "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign synastry, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
+    "markdown": "Kindred Stars uses astrology as a framework for meeting people and exploring compatibility. The app offers profile creation, discovery, matches, and compatibility breakdowns. Its matching framework considers sign-pair heuristics, elemental harmony, emotional alignment, communication and stability. Astrology readings are for entertainment and self-reflection only; scores do not establish whether a relationship will be healthy or successful. Users should evaluate matches through mutual respect, communication, shared values and safety.\n\n[Matching methodology](/guides/how-kindred-stars-matching-works) · [Birth chart compatibility](/guides/birth-chart-compatibility) · [Astrology dating app comparisons](/best-astrology-dating-apps) · [Explore pricing](/pricing) · [Safety tips](/safety) · [Terms of service](/terms)",
     "lastmod": "2026-12-30",
     "contentSource": "components/marketing/HomePage.tsx",
     "seoTitle": "Kindred Stars | Astrology-Based Dating & Compatibility",
@@ -17,7 +17,7 @@
     "group": "Core",
     "source": "app/pricing/page.tsx",
     "description": "Compare the free experience with the Kindred Stars+ subscription and see current subscription details.",
-    "markdown": "Kindred Stars offers a free option and an optional Kindred Stars+ subscription. The pricing page describes paid access to unlimited swipes, messaging all matches, the full synastry chart, deeper compatibility breakdowns, seeing likes, and priority profile visibility. Consult the live pricing page for the current price, billing terms and available features. The subscription is optional; a compatibility score is not a guarantee of relationship outcomes.",
+    "markdown": "Kindred Stars offers a free option and an optional Kindred Stars+ subscription. The pricing page describes paid access to unlimited swipes, messaging all matches, the astrology-themed compatibility visualization, deeper compatibility breakdowns, seeing likes, and priority profile visibility. Consult the live pricing page for the current price, billing terms and available features. The subscription is optional; a compatibility score is not a guarantee of relationship outcomes.",
     "lastmod": "2026-12-30",
     "contentSource": "components/marketing/PricingContent.tsx",
     "seoTitle": "Kindred Stars Pricing | Free and Kindred Stars+",
@@ -108,7 +108,7 @@
     "description": "Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.",
     "seoTitle": "Dating Guides | Kindred Stars",
     "seoDescription": "Practical advice for adult daters: how to start dating, choose an app, create a profile and arrange safer first dates.",
-    "markdown": "Browse dating guides and comparisons for adults. Our guides focus on realistic steps, safety and mutual respect; astrology is optional entertainment. [Start dating online](/guides/how-to-start-online-dating) · [Compare apps](/best-dating-apps-2026).",
+    "markdown": "Browse dating guides and comparisons for adults. Our guides focus on realistic steps, safety and mutual respect; astrology is optional entertainment. [Start dating online](/guides/how-to-start-online-dating) · [Compare apps](/best-dating-apps-2026). · [Understand birth chart compatibility](/guides/birth-chart-compatibility) · [Read Kindred Stars methodology](/guides/how-kindred-stars-matching-works).",
     "lastmod": "2026-12-30"
   },
   {
@@ -119,7 +119,7 @@
     "description": "Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.",
     "seoTitle": "Dating App Comparisons | Kindred Stars",
     "seoDescription": "Compare dating apps by actual features, pricing structure and dating goals. Find published sources and practical trade-offs.",
-    "markdown": "Browse feature-based dating app comparisons published by Kindred Stars. We disclose our affiliation, use current product documentation and do not assert unverified success rates. [Hinge vs Bumble](/vs/hinge-vs-bumble) · [Compare six dating apps](/best-dating-apps-2026).",
+    "markdown": "Browse feature-based dating app comparisons published by Kindred Stars. We disclose our affiliation, use current product documentation and do not assert unverified success rates. [Hinge vs Bumble](/vs/hinge-vs-bumble) · [Compare six dating apps](/best-dating-apps-2026). · [Kindred Stars vs Hinge](/vs/kindred-stars-vs-hinge) · [Kindred Stars vs NUiT](/vs/kindred-stars-vs-nuit).",
     "lastmod": "2026-12-30"
   },
   {
@@ -172,7 +172,7 @@
     "group": "Research",
     "source": "app/research/page.tsx",
     "description": "Explore dated online dating survey findings from external researchers.",
-    "markdown": "Dated Pew Research Center statistics on U.S. dating app use and experiences. These are external studies, not a Kindred Stars survey.",
+    "markdown": "Dated Pew Research Center survey statistics on dating and astrology practices and Census Bureau city population information. These are external sources, not an original Kindred Stars survey; none measures Kindred Stars membership or validates astrology-based matching.",
     "lastmod": "2026-12-30",
     "seoTitle": "Online dating research and statistics | Kindred Stars",
     "seoDescription": "Explore dated online dating survey findings from external researchers."

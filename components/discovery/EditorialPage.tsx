@@ -57,6 +57,7 @@ export function EditorialPage({ article }: { article: Article }) {
           <p className="mt-4 text-sm text-stone-600">Published by <Link href={author.path} className="underline underline-offset-2">{article.author}</Link> · Last updated <time dateTime={article.lastmod}>{date(article.lastmod)}</time></p>
         </header>
         <p className="mt-8 p-5 sm:p-7 rounded-2xl bg-indigo-50 border border-indigo-100 text-base leading-relaxed text-indigo-950">{article.summary}</p>
+        {article.kind !== "guide" && <p className="mt-3 text-sm leading-6 text-stone-600">Disclosure: Kindred Stars publishes this comparison and may be one of the listed products. We compare documented features, not independently measured dating success. <Link href={author.path} className="underline underline-offset-2">Editorial standards</Link>.</p>}
         <aside className="my-8 rounded-xl border-l-4 border-indigo-700 bg-white p-5">
           <p className="font-serif text-3xl font-semibold text-indigo-900">{stat.label}</p>
           <p className="mt-2 leading-relaxed">{stat.statement}</p>

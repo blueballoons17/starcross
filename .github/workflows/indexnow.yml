@@ -1,22 +1,39 @@
-name: Notify IndexNow after Vercel production deployment
+name: Notify IndexNow after verified public deployment
 on:
-  repository_dispatch:
-    types: [vercel.deployment.success]
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'components/marketing/**'
+      - 'components/discovery/**'
+      - 'content/**'
+      - 'lib/discovery/**'
+      - 'public/llms*.txt'
+      - 'public/robots.txt'
+      - 'scripts/submit-indexnow-public.mjs'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: true
 jobs:
   notify:
-    if: github.event.client_payload.environment == 'production'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
-          ref: ${{ github.event.client_payload.git.sha }}
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: node scripts/indexnow-after-deploy.mjs
+      - run: npm run discovery:check
+      - if: github.event_name == 'push'
+        run: node scripts/submit-indexnow-public.mjs
         env:
-          INDEXNOW_WEBHOOK_SECRET: ${{ secrets.INDEXNOW_WEBHOOK_SECRET }}
+          INDEXNOW_BEFORE_SHA: ${{ github.event.before }}
+      - if: github.event_name == 'workflow_dispatch'
+        run: node scripts/submit-indexnow-public.mjs --all
