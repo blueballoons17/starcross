@@ -8,7 +8,7 @@ import author from "@/content/authors/kindred-stars.json";
 export const dynamic = "force-static";
 export const metadata = publicMetadata(author.path);
 export default function AuthorPage() {
-  return <div className="min-h-screen bg-[#faf8f4] text-stone-900"><EditorialHeader /><main className="max-w-3xl mx-auto px-5 py-12">
+  return <div className="min-h-screen bg-[#faf8f4] text-stone-900"><EditorialHeader /><main id="main-content" tabIndex={-1} className="max-w-3xl mx-auto px-5 py-12">
     <Breadcrumbs items={[{name:"Home",path:"/"},{name:author.name,path:author.path}]} />
     <h1 className="font-serif text-4xl mt-8 mb-5">About the Kindred Stars editorial team</h1>
     <p className="leading-8">{author.bio}</p>

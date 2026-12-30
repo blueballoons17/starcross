@@ -10,6 +10,8 @@
 - [Terms of service](https://www.kindredstars.org/terms): Kindred Stars' service terms, eligibility, subscriptions and astrology disclaimer.
 - [Cookie policy](https://www.kindredstars.org/cookies): Information about cookies and similar technologies used by Kindred Stars.
 - [About the Kindred Stars editorial team](https://www.kindredstars.org/authors/kindred-stars): Our editorial standards, disclosure and articles.
+- [Free dating tools](https://www.kindredstars.org/tools): Explore free browser-based tools for dating profiles and app selection.
+- [Embed a dating app comparison](https://www.kindredstars.org/embed): Share a public, read-only dating app comparison widget.
 
 ## Comparisons
 
@@ -27,11 +29,13 @@ No published pages in this category yet.
 - [Reporting concerns](https://www.kindredstars.org/safety/reporting): How to report suspected scams, harassment, fake profiles and other violations.
 - [Safety resources](https://www.kindredstars.org/safety/resources): External organisations and resources for safety and support.
 - [Dating guides](https://www.kindredstars.org/guides): Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.
+- [Dating profile checklist](https://www.kindredstars.org/tools/profile-grader): Review dating profile basics without uploading any photos.
+- [Which dating app should I try?](https://www.kindredstars.org/tools/which-dating-app-quiz): Compare app discovery styles using a short, browser-only quiz.
 - [I want to start dating: a practical beginner's guide](https://www.kindredstars.org/guides/how-to-start-online-dating): A practical guide to deciding what you want, choosing an app, building a profile, starting conversations and planning safe first dates.
 
 ## Research
 
-No published pages in this category yet.
+- [Online dating research and statistics](https://www.kindredstars.org/research): Explore dated online dating survey findings from external researchers.
 
 ## Listicles
 
@@ -40,4 +44,4 @@ No published pages in this category yet.
 
 ## News
 
-No published pages in this category yet.
+- [Discovery changelog](https://www.kindredstars.org/changelog): Track dated changes to Kindred Stars public editorial content.

@@ -25,10 +25,13 @@ export function CompareTable({ apps }: { apps: App[] }) {
 
 export function EditorialHeader() {
   return <header className="border-b border-stone-200 bg-[#faf8f4]">
+    <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:text-indigo-900 focus:p-3 focus:underline">Skip to main content</a>
     <nav aria-label="Main" className="max-w-5xl mx-auto px-5 py-5 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
       <Link className="tracking-[.2em] font-semibold text-stone-900 mr-auto" href="/">kindred stars</Link>
       <Link href="/guides" className="text-stone-700 hover:underline">Guides</Link>
       <Link href="/vs" className="text-stone-700 hover:underline">Comparisons</Link>
+      <Link href="/tools" className="text-stone-700 hover:underline">Tools</Link>
+      <Link href="/research" className="text-stone-700 hover:underline">Research</Link>
       <Link href="/pricing" className="text-stone-700 hover:underline">Pricing</Link>
       <Link href="/signup" className="rounded-full bg-stone-900 text-white px-4 py-2">Join free</Link>
     </nav>
@@ -41,7 +44,7 @@ export function EditorialPage({ article }: { article: Article }) {
   const breadcrumbs = [{ name: "Home", path: "/" }, ...(article.kind === "guide" ? [{ name: "Guides", path: "/guides" }] : article.kind === "comparison" ? [{ name: "Comparisons", path: "/vs" }] : []), { name: article.title, path }];
   return <div className="min-h-screen bg-[#faf8f4] text-stone-900">
     <EditorialHeader />
-    <main className="max-w-5xl mx-auto px-5 sm:px-8 py-10 lg:py-16">
+    <main id="main-content" tabIndex={-1} className="max-w-5xl mx-auto px-5 sm:px-8 py-10 lg:py-16">
       <Breadcrumbs items={breadcrumbs} />
       <article className="max-w-4xl mx-auto mt-8">
         <ArticleSchema article={{ headline: article.title, description: article.seoDescription, datePublished: article.publishedAt, dateModified: article.lastmod, author: { name: article.author, url: brand.origin + author.path, type: "Organization" }, image: brand.image, wordCount: wordCount(article), path }} />
@@ -94,7 +97,7 @@ export function EditorialPage({ article }: { article: Article }) {
 export function EditorialHub({ kind, title, description, path }: { kind: "comparison" | "guide"; title: string; description: string; path: string }) {
   const featured = publicPages.filter(page => page.article?.kind === kind || page.article?.kind === "listicle");
   return <div className="min-h-screen bg-[#faf8f4] text-stone-900"><EditorialHeader />
-    <main className="max-w-4xl mx-auto px-5 py-14">
+    <main id="main-content" tabIndex={-1} className="max-w-4xl mx-auto px-5 py-14">
       <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: title, path }]} />
       <h1 className="font-serif text-4xl sm:text-5xl font-semibold my-8">{title}</h1>
       <p className="max-w-2xl text-stone-700 leading-8">{description}</p>

@@ -132,5 +132,71 @@
     "lastmod": "2026-12-30",
     "seoTitle": "Editorial Team and Standards | Kindred Stars",
     "seoDescription": "Learn how Kindred Stars researches, writes and reviews dating app comparisons and guides, including our editorial disclosures."
+  },
+  {
+    "path": "/tools",
+    "title": "Free dating tools",
+    "group": "Core",
+    "source": "app/tools/page.tsx",
+    "description": "Explore free browser-based tools for dating profiles and app selection.",
+    "markdown": "Explore browser-only dating tools: a profile checklist and app discovery quiz. No account required.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Free dating tools | Kindred Stars",
+    "seoDescription": "Explore free browser-based tools for dating profiles and app selection."
+  },
+  {
+    "path": "/tools/profile-grader",
+    "title": "Dating profile checklist",
+    "group": "Guides",
+    "source": "app/tools/profile-grader/page.tsx",
+    "description": "Review dating profile basics without uploading any photos.",
+    "markdown": "A six-item interactive checklist reviews profile clarity, conversation starters, honesty and privacy. It is not an attractiveness score and stores no answers.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating profile checklist | Kindred Stars",
+    "seoDescription": "Review dating profile basics without uploading any photos."
+  },
+  {
+    "path": "/tools/which-dating-app-quiz",
+    "title": "Which dating app should I try?",
+    "group": "Guides",
+    "source": "app/tools/which-dating-app-quiz/page.tsx",
+    "description": "Compare app discovery styles using a short, browser-only quiz.",
+    "markdown": "Compare prompt-led, swipe-based, curated and astrology-based discovery styles. Suggestions reflect documented features, not predicted match success.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Which dating app should I try? | Kindred Stars",
+    "seoDescription": "Compare app discovery styles using a short, browser-only quiz."
+  },
+  {
+    "path": "/research",
+    "title": "Online dating research and statistics",
+    "group": "Research",
+    "source": "app/research/page.tsx",
+    "description": "Explore dated online dating survey findings from external researchers.",
+    "markdown": "Dated Pew Research Center statistics on U.S. dating app use and experiences. These are external studies, not a Kindred Stars survey.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Online dating research and statistics | Kindred Stars",
+    "seoDescription": "Explore dated online dating survey findings from external researchers."
+  },
+  {
+    "path": "/changelog",
+    "title": "Discovery changelog",
+    "group": "News",
+    "source": "app/changelog/page.tsx",
+    "description": "Track dated changes to Kindred Stars public editorial content.",
+    "markdown": "December 30, 2026: reviewed editorial guides, comparison pages, author disclosure, feeds, external research summaries and browser-based tools. No matching-algorithm change.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Discovery changelog | Kindred Stars",
+    "seoDescription": "Track dated changes to Kindred Stars public editorial content."
+  },
+  {
+    "path": "/embed",
+    "title": "Embed a dating app comparison",
+    "group": "Core",
+    "source": "app/embed/page.tsx",
+    "description": "Share a public, read-only dating app comparison widget.",
+    "markdown": "Embed a read-only comparison of two reviewed dating apps, with no personalized data or login. Choose distinct app IDs in the widget URL. Pricing can change; comparisons describe features, not match success.",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Embed a Dating App Comparison | Kindred Stars",
+    "seoDescription": "Share a privacy-conscious, read-only dating app comparison widget. Choose two reviewed apps and embed their feature and pricing table."
   }
 ]

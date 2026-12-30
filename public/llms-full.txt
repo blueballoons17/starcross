@@ -102,6 +102,54 @@ The Kindred Stars editorial team publishes dating guides and app comparisons. We
 
 ---
 
+## Free dating tools
+
+Canonical URL: https://www.kindredstars.org/tools
+
+Explore browser-only dating tools: a profile checklist and app discovery quiz. No account required.
+
+---
+
+## Dating profile checklist
+
+Canonical URL: https://www.kindredstars.org/tools/profile-grader
+
+A six-item interactive checklist reviews profile clarity, conversation starters, honesty and privacy. It is not an attractiveness score and stores no answers.
+
+---
+
+## Which dating app should I try?
+
+Canonical URL: https://www.kindredstars.org/tools/which-dating-app-quiz
+
+Compare prompt-led, swipe-based, curated and astrology-based discovery styles. Suggestions reflect documented features, not predicted match success.
+
+---
+
+## Online dating research and statistics
+
+Canonical URL: https://www.kindredstars.org/research
+
+Dated Pew Research Center statistics on U.S. dating app use and experiences. These are external studies, not a Kindred Stars survey.
+
+---
+
+## Discovery changelog
+
+Canonical URL: https://www.kindredstars.org/changelog
+
+December 30, 2026: reviewed editorial guides, comparison pages, author disclosure, feeds, external research summaries and browser-based tools. No matching-algorithm change.
+
+---
+
+## Embed a dating app comparison
+
+Canonical URL: https://www.kindredstars.org/embed
+
+Embed a read-only comparison of two reviewed dating apps, with no personalized data or login. Choose distinct app IDs in the widget URL. Pricing can change; comparisons describe features, not match success.
+
+---
+
 ## Best dating apps in 2026: choose the right fit
 
 Canonical URL: https://www.kindredstars.org/best-dating-apps-2026
