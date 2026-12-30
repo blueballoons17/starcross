@@ -58,6 +58,7 @@ export function EditorialPage({ article }: { article: Article }) {
         </header>
         <p className="mt-8 p-5 sm:p-7 rounded-2xl bg-indigo-50 border border-indigo-100 text-base leading-relaxed text-indigo-950">{article.summary}</p>
         {article.kind !== "guide" && <p className="mt-3 text-sm leading-6 text-stone-600">Disclosure: Kindred Stars publishes this comparison and may be one of the listed products. We compare documented features, not independently measured dating success. <Link href={author.path} className="underline underline-offset-2">Editorial standards</Link>.</p>}
+        {article.tags.includes("astrology") && <section className="mt-6 rounded-2xl bg-[#10142b] text-white p-5"><h2 className="font-serif text-xl">Try a free zodiac compatibility calculator</h2><p className="mt-2 text-indigo-100 text-sm">Choose two sun signs to see an illustrative score and conversation prompts. No account needed.</p><div className="mt-4 flex flex-wrap gap-3"><Link href="/tools/zodiac-compatibility-calculator" className="rounded-full bg-white text-stone-900 px-4 py-2 font-medium text-sm">Calculate compatibility</Link>{path!=="/nuit-alternatives" && <Link href="/nuit-alternatives" className="px-4 py-2 text-indigo-100 underline text-sm">NUiT alternatives</Link>}</div></section>}
         <aside className="my-8 rounded-xl border-l-4 border-indigo-700 bg-white p-5">
           <p className="font-serif text-3xl font-semibold text-indigo-900">{stat.label}</p>
           <p className="mt-2 leading-relaxed">{stat.statement}</p>

@@ -97,5 +97,14 @@
     "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
     "publishedAt": "2023-02-02",
     "publisher": "Pew Research Center"
+  },
+  {
+    "id": "positive-experiences",
+    "label": "53%",
+    "statement": "In Pew Research Center’s July 2022 U.S. survey, 53% of people who had ever used an online dating platform described their overall experience as at least somewhat positive.",
+    "context": "The statistic describes experiences across dating platforms, not NUiT or Kindred Stars, and is not a measure of relationship success.",
+    "publisher": "Pew Research Center",
+    "publishedAt": "2023-02-14",
+    "source": "https://www.pewresearch.org/short-reads/2023/02/14/key-findings-about-online-dating-in-the-u-s/"
   }
 ]

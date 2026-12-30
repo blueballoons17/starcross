@@ -10,15 +10,16 @@
 - [Terms of service](https://www.kindredstars.org/terms): Kindred Stars' service terms, eligibility, subscriptions and astrology disclaimer.
 - [Cookie policy](https://www.kindredstars.org/cookies): Information about cookies and similar technologies used by Kindred Stars.
 - [About the Kindred Stars editorial team](https://www.kindredstars.org/authors/kindred-stars): Our editorial standards, disclosure and articles.
-- [Free dating tools](https://www.kindredstars.org/tools): Explore free browser-based tools for dating profiles and app selection.
+- [Free dating tools](https://www.kindredstars.org/tools): Free browser-based zodiac calculator, dating profile checklist and app selection quiz.
 - [Embed a dating app comparison](https://www.kindredstars.org/embed): Share a public, read-only dating app comparison widget.
+- [Kindred Stars press and creator resources](https://www.kindredstars.org/press): Product facts, free resources and contact information for independent reviewers.
 
 ## Comparisons
 
 - [Dating app comparisons](https://www.kindredstars.org/vs): Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.
 - [Hinge vs Bumble: which dating app fits your style?](https://www.kindredstars.org/vs/hinge-vs-bumble): Compare Hinge and Bumble's profile formats, conversation flow, subscription approach and practical trade-offs for intentional dating.
 - [Kindred Stars vs Hinge: astrology-themed dating or prompt-led profiles?](https://www.kindredstars.org/vs/kindred-stars-vs-hinge): Compare Hinge and Kindred Stars by profile discovery, conversation style, pricing and what their matching features can actually tell you.
-- [Kindred Stars vs NUiT: comparing two astrology dating experiences](https://www.kindredstars.org/vs/kindred-stars-vs-nuit): Compare NUiT and Kindred Stars on astrology features, approximate matching scores, dating or friendship goals and practical availability.
+- [Kindred Stars vs NUiT: features and service transition](https://www.kindredstars.org/vs/kindred-stars-vs-nuit): NUiT announced a service transition. Compare its historical astrology features with Kindred Stars, a web-based dating option.
 
 ## Cities
 
@@ -33,6 +34,7 @@
 - [Dating guides](https://www.kindredstars.org/guides): Practical, evidence-aware guidance on getting started with dating, profiles, conversations, and safety.
 - [Dating profile checklist](https://www.kindredstars.org/tools/profile-grader): Review dating profile basics without uploading any photos.
 - [Which dating app should I try?](https://www.kindredstars.org/tools/which-dating-app-quiz): Compare app discovery styles using a short, browser-only quiz.
+- [Free zodiac compatibility calculator](https://www.kindredstars.org/tools/zodiac-compatibility-calculator): Choose any two sun signs for a free illustrative score, explanation and conversation prompts.
 - [I want to start dating: a practical beginner's guide](https://www.kindredstars.org/guides/how-to-start-online-dating): A practical guide to deciding what you want, choosing an app, building a profile, starting conversations and planning safe first dates.
 - [Birth chart compatibility: what synastry means and how to use it thoughtfully](https://www.kindredstars.org/guides/birth-chart-compatibility): Learn what birth chart comparison means, why birth details matter, and how to interpret astrology without treating it as scientific evidence.
 - [How Kindred Stars matching works: the compatibility score explained](https://www.kindredstars.org/guides/how-kindred-stars-matching-works): Understand the current Kindred Stars compatibility heuristic, approximate chart inputs, breakdown categories, and what the score does not measure.
@@ -40,14 +42,16 @@
 ## Research
 
 - [Online dating research and statistics](https://www.kindredstars.org/research): Explore dated online dating survey findings from external researchers.
+- [Zodiac compatibility scoring methodology and matrix](https://www.kindredstars.org/research/zodiac-compatibility-methodology): A transparent versioned score formula and downloadable 144-pair sign matrix.
 
 ## Listicles
 
 - [Best dating apps in 2026: choose the right fit](https://www.kindredstars.org/best-dating-apps-2026): Compare Hinge, Bumble, Tinder, Coffee Meets Bagel, The League and Kindred Stars by features, price structure and dating goals.
 - [Best dating apps for college students in 2026](https://www.kindredstars.org/best-dating-apps-college-students-2026): Compare adult dating apps for college life, limited budgets, busy schedules, different relationship goals and safe campus dating.
 - [Best dating apps in Philadelphia (2026): a local guide](https://www.kindredstars.org/best-dating-apps-philadelphia-2026): Compare dating app styles for Philadelphia, from University City to Center City, with practical local dating and safety advice.
-- [Best astrology dating apps: compare chart-based and astrology-themed options](https://www.kindredstars.org/best-astrology-dating-apps): Compare Kindred Stars, NUiT and Stars Align by features, pricing considerations and the limits of astrology-based compatibility scores.
+- [Best astrology dating apps: compare chart-based and astrology-themed options](https://www.kindredstars.org/best-astrology-dating-apps): Compare astrology dating apps, NUiT’s announced transition, Stars Align beta access and Kindred Stars’ web-based experience.
 - [Best dating apps for serious relationships: how to choose intentionally](https://www.kindredstars.org/best-dating-apps-for-serious-relationships): Compare Hinge, eharmony, Match, Coffee Meets Bagel and Kindred Stars for long-term dating goals, with practical questions to ask before subscribing.
+- [NUiT alternatives: astrology dating options after its announced service transition](https://www.kindredstars.org/nuit-alternatives): NUiT announced a transition. Compare alternatives including Kindred Stars, Stars Align and Hinge, and try a free zodiac compatibility calculator.
 
 ## News
 

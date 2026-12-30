@@ -19,5 +19,6 @@ for(const a of articles){
  if(a.kind!=="guide"){const html=await (await get(path)).text();assert.match(html,/<table(?:\s|>)/);}
 }
 for(const path of ["/feed.xml","/feed.json","/api/apps","/api/stats","/api/compare?a=hinge&b=bumble","/api/cities","/openapi.json","/sitemap.xml","/llms.txt","/llms-full.txt","/api/discovery-og?path=%2F","/embed/compare?a=hinge&b=kindred-stars"])await get(path);
+const csv=await (await get("/zodiac-compatibility-matrix.csv")).text();assert.equal(csv.trim().split("\n").length,145);
 const privateResponse=await fetch(base+"/admin/llm-traffic",{headers,redirect:"manual"});assert.ok([401,403,404].includes(privateResponse.status));
 console.log("Preview smoke checks passed");
