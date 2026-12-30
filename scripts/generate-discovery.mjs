@@ -5,9 +5,10 @@ import { resolve } from "node:path";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const origin = "https://www.kindredstars.org";
 const pages = JSON.parse(readFileSync(resolve(root, "content/public-pages.json"), "utf8"));
-const groups = ["Core", "Comparisons", "Cities", "Guides", "Research"];
+const groups = ["Core", "Comparisons", "Cities", "Guides", "Research", "Listicles", "News"];
 const reserved = /^\/(api|admin|discover|matches|messages|astrology|profile|chat|onboarding|login|signup|forgot-password|reset-password|uploads)(\/|$)/;
 const paths = new Set();
+const titles = new Set();
 for (const page of pages) {
   if (!/^\/(?:[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*)?$/.test(page.path) || reserved.test(page.path) || paths.has(page.path)) {
     throw new Error("Invalid, private or duplicate discovery path: " + page.path);
@@ -17,7 +18,9 @@ for (const page of pages) {
       !existsSync(resolve(root, page.source))) {
     throw new Error("Incomplete or missing public page: " + page.path);
   }
+  if (titles.has(page.title) || !/^\d{4}-\d{2}-\d{2}$/.test(page.lastmod) || !Number.isFinite(Date.parse(page.lastmod)) || new Date(page.lastmod).toISOString().slice(0, 10) !== page.lastmod || Date.parse(page.lastmod) > Date.now()) throw new Error("Duplicate title or invalid lastmod: " + page.path);
   paths.add(page.path);
+  titles.add(page.title);
 }
 const intro = "# Kindred Stars\n\n> Astrology-based dating platform for exploring compatibility and meaningful connections. Astrology is for entertainment and self-reflection, not a scientifically validated predictor of relationship success.\n";
 const url = (page) => origin + page.path;

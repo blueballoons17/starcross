@@ -18,3 +18,11 @@ Next.js 16.2.6 App Router, Prisma 7, NextAuth, Stripe, PostHog and Vercel Analyt
 ## Verification
 
 After the preview build, request /robots.txt, /llms.txt, /llms-full.txt, /.well-known/security.txt, /.well-known/ai-plugin.json and /openapi.json. Confirm the public links resolve and no authenticated pages or data appear. Check the canonical live hostname and any redirects, then merge only after a successful preview.
+
+## Phase 2: sitemap and IndexNow
+
+The sitemap index includes only populated categories. The other child routes return 404 until approved pages exist. `lastmod` values are reviewable dates of source-page changes obtained from the repository's Git history, not deployment timestamps. Update on significant changes. Google removed its sitemap ping endpoint, and Bing recommends IndexNow. Submit the canonical sitemap URL in Search Console and Bing Webmaster Tools after domain verification.
+
+IndexNow uses the public ownership key in content/indexnow.json, served at the matching root TXT path. It is not an authentication credential. Generate an independent secret (at least 32 characters) and configure `INDEXNOW_WEBHOOK_SECRET` in both Vercel's Production environment and GitHub Actions Secrets. Never commit the secret. The production-only POST /api/indexnow accepts an authenticated body of `{"paths":["/pricing"]}`, at most 100 allowlisted canonical paths, and returns the upstream result without exposing secrets. The deployment script submits only new or changed public URLs from the latest deployed commit. If multiple commits were promoted together, use the endpoint for all changed paths from that deployment range. An accepted submission is not a guarantee of indexing.
+
+Verify www is the actual live canonical domain before enabling submissions. Check /sitemap.xml and its linked child sitemaps; empty categories intentionally return 404. Run `npm run discovery:test` before release. Configure a Vercel deployment-success GitHub Actions workflow or invoke the deployment script after a successful production release. The workflow must not submit preview URLs.
