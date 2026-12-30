@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "philadelphia",
+    "name": "Philadelphia",
+    "state": "Pennsylvania",
+    "country": "United States",
+    "population": 1574281,
+    "populationReferenceDate": "2025-07-01",
+    "populationSource": "https://www.census.gov/quickfacts/philadelphiacitypennsylvania",
+    "universities": [
+      "university-of-pennsylvania",
+      "drexel-university",
+      "temple-university"
+    ],
+    "dateSpotCategories": [
+      "public cafes",
+      "museums",
+      "public markets",
+      "busy public parks"
+    ],
+    "guidePath": "/best-dating-apps-philadelphia-2026",
+    "memberCount": null
+  }
+]

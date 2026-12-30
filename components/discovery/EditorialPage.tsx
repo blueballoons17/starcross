@@ -30,6 +30,7 @@ export function EditorialHeader() {
       <Link className="tracking-[.2em] font-semibold text-stone-900 mr-auto" href="/">kindred stars</Link>
       <Link href="/guides" className="text-stone-700 hover:underline">Guides</Link>
       <Link href="/vs" className="text-stone-700 hover:underline">Comparisons</Link>
+      <Link href="/cities" className="text-stone-700 hover:underline">Cities</Link>
       <Link href="/tools" className="text-stone-700 hover:underline">Tools</Link>
       <Link href="/research" className="text-stone-700 hover:underline">Research</Link>
       <Link href="/pricing" className="text-stone-700 hover:underline">Pricing</Link>
@@ -59,7 +60,7 @@ export function EditorialPage({ article }: { article: Article }) {
         <aside className="my-8 rounded-xl border-l-4 border-indigo-700 bg-white p-5">
           <p className="font-serif text-3xl font-semibold text-indigo-900">{stat.label}</p>
           <p className="mt-2 leading-relaxed">{stat.statement}</p>
-          <p className="mt-2 text-sm text-stone-600">{stat.context} <a className="text-indigo-800 underline underline-offset-2" href={stat.source}>Pew Research Center, {stat.publishedAt.slice(0, 4)}</a>.</p>
+          <p className="mt-2 text-sm text-stone-600">{stat.context} <a className="text-indigo-800 underline underline-offset-2" href={stat.source}>{stat.publisher}, {stat.publishedAt.slice(0, 4)}</a>.</p>
         </aside>
         {apps.length > 0 && <section className="my-10"><h2 className="font-serif text-2xl font-semibold mb-4">Compare dating apps</h2><CompareTable apps={apps} /><p className="mt-3 text-xs text-stone-600">Features and subscription information may vary. Confirm current pricing and local availability before paying.</p></section>}
         <nav aria-label="On this page" className="my-8 rounded-xl border border-stone-200 bg-white p-5 lg:sticky lg:top-4 lg:float-right lg:ml-6 lg:w-52"><h2 className="font-semibold mb-3">On this page</h2><ul className="space-y-2 text-sm">{article.sections.map((section,i)=><li key={section.heading}><a href={"#section-"+(i+1)} className="text-indigo-800 underline underline-offset-2">{section.heading}</a></li>)}</ul></nav>

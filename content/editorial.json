@@ -95,7 +95,8 @@
       "online-dating",
       "app-comparison",
       "relationship-goals"
-    ]
+    ],
+    "sources": []
   },
   {
     "publishedAt": "2026-12-30",
@@ -186,7 +187,8 @@
       "college",
       "online-dating",
       "app-comparison"
-    ]
+    ],
+    "sources": []
   },
   {
     "publishedAt": "2026-12-30",
@@ -271,7 +273,8 @@
       "app-comparison",
       "relationship-goals",
       "online-dating"
-    ]
+    ],
+    "sources": []
   },
   {
     "publishedAt": "2026-12-30",
@@ -361,6 +364,108 @@
       "online-dating",
       "relationship-goals",
       "safety"
+    ],
+    "sources": []
+  },
+  {
+    "publishedAt": "2026-12-30",
+    "lastmod": "2026-12-30",
+    "author": "Kindred Stars",
+    "authorType": "Organization",
+    "slug": "best-dating-apps-philadelphia-2026",
+    "kind": "listicle",
+    "title": "Best dating apps in Philadelphia (2026): a local guide",
+    "seoTitle": "Best Dating Apps in Philadelphia (2026) | Kindred Stars",
+    "seoDescription": "Compare dating app styles for Philadelphia, from University City to Center City, with practical local dating and safety advice.",
+    "summary": "Philadelphia has distinct campus, residential and professional communities, so think about where you actually spend time before choosing a dating app. Compare profile styles and a realistic travel radius rather than assuming one platform has the most local members. Try a free option before subscribing, and agree on a comfortable public first-date location.",
+    "statId": "philadelphia-population",
+    "appIds": [
+      "hinge",
+      "bumble",
+      "coffee-meets-bagel",
+      "kindred-stars",
+      "tinder",
+      "the-league"
+    ],
+    "tags": [
+      "online-dating",
+      "app-comparison",
+      "philadelphia",
+      "college"
+    ],
+    "sources": [
+      {
+        "name": "U.S. Census Bureau — Philadelphia QuickFacts",
+        "url": "https://www.census.gov/quickfacts/philadelphiacitypennsylvania"
+      },
+      {
+        "name": "University of Pennsylvania — Philadelphia campus",
+        "url": "https://hr.wharton.upenn.edu/philadelphia-campus/"
+      },
+      {
+        "name": "Drexel University — University City campus",
+        "url": "https://drexel.edu/about/locations/university-city-campus"
+      },
+      {
+        "name": "Temple University — Main Campus",
+        "url": "https://bulletin.temple.edu/undergraduate/campuses/main-campus/"
+      },
+      {
+        "name": "SEPTA — transit maps",
+        "url": "https://septa.org/maps/"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Start with your actual daily geography",
+        "paragraphs": [
+          "Philadelphia is a city of overlapping communities, rather than a single dating pool. If you spend most of your time in University City, Center City, North Philadelphia or another neighborhood, your practical radius may look very different from someone who regularly travels across the city. A broad distance setting can bring up more suggestions, but a match who is far outside your normal routine may be difficult to meet. Think about time and transit rather than miles alone.",
+          "If you are a student, do not assume you must date only people at your own school. The University of Pennsylvania and Drexel have campuses in University City, while Temple’s Main Campus is in a different part of Philadelphia. These are different communities, and campus schedules, event access and commuting choices may shape how you arrange a date. Only date adults, and respect institutional boundaries and other people’s preferences."
+        ]
+      },
+      {
+        "heading": "Comparing the six discovery styles",
+        "paragraphs": [
+          "Hinge emphasizes prompts and reactions to specific profile details. This can be helpful if you prefer starting a conversation with a shared interest instead of a generic greeting. Bumble has documented opening-message features; check the current rules and available options in your app. Coffee Meets Bagel offers a more curated routine, which may suit someone who does not want another large feed to browse after a full day of classes or work.",
+          "Tinder provides a swipe-oriented way to explore profiles, although a match does not tell you what someone is looking for. The League positions itself around career and education interests, so compare its current access requirements and subscription details before investing time. Kindred Stars is an astrology-themed option for people who enjoy discussing birth charts and compatibility as a conversation starter. We publish Kindred Stars and do not have an independent count of its active users in Philadelphia. Its compatibility framework cannot predict whether a relationship will succeed."
+        ]
+      },
+      {
+        "heading": "Make the first date easy to attend and leave",
+        "paragraphs": [
+          "Choose a public setting that both people can reach and leave independently. Philadelphia offers several types of first-date options: a café in a busy commercial neighborhood, a museum visit, a public market, or a brief daytime walk in a well-trafficked setting. The point is not to impress someone with a complicated itinerary. A short meeting with a clear time window gives both people space to decide whether they want another date. Confirm opening hours, accessibility, admissions and transport with official sources before making plans.",
+          "SEPTA’s official network maps can help you compare neighborhood travel options. Discuss where you will meet without sharing your home address or exact daily schedule. Tell someone you trust about your plan, arrange your own transportation and leave if you feel uncomfortable. Be flexible if someone would rather meet closer to their regular route or choose a different venue."
+        ]
+      },
+      {
+        "heading": "A practical two-week experiment",
+        "paragraphs": [
+          "Pick one app based on how you like to discover people. Build your profile around two or three genuine interests, a clear statement of what you are open to and current photos. Spend a manageable amount of time reading profiles, start conversations thoughtfully and notice which interactions feel reciprocal. Avoid treating the number of matches as a score of your appearance or worth.",
+          "After two weeks, evaluate your experience rather than just the number of likes. Did you encounter people within a realistic radius? Did the available profile information help you start worthwhile conversations? Did the interaction style work with your schedule? If the answer is no, try a different discovery format. There is no verified local performance ranking in this guide; the aim is to make a more informed choice, not to promise a specific outcome."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which dating app is best in Philadelphia?",
+        "answer": "No independently verified local ranking is presented here. Choose the discovery style that suits your preferences, try it for free, and assess whether the local pool is relevant."
+      },
+      {
+        "question": "Which apps should Philadelphia college students try?",
+        "answer": "Consider prompt-led profiles, curated suggestions and other formats based on your comfort and schedule. Hinge, Bumble, Coffee Meets Bagel, Tinder, The League and Kindred Stars differ in features; none is guaranteed to produce matches."
+      },
+      {
+        "question": "What is a good first date in Philadelphia?",
+        "answer": "Choose a mutually convenient, public setting such as a café, market or museum. Confirm hours and transit, arrange your own transportation and make the plan easy to leave."
+      }
+    ],
+    "related": [
+      "/best-dating-apps-2026",
+      "/best-dating-apps-college-students-2026",
+      "/guides/how-to-start-online-dating",
+      "/safety",
+      "/cities",
+      "/tools/which-dating-app-quiz"
     ]
   }
 ]

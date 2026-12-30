@@ -26,7 +26,7 @@ export async function publicApi(request:Request, kind:"apps"|"stats"|"compare"|"
   if (!await permitted(request)) return Response.json({error:"Rate limit exceeded."},{status:429,headers:{...headers,"Cache-Control":"no-store","Retry-After":"60"}});
   if(kind==="apps") return Response.json({apps,coverage:"Reviewed catalog; not exhaustive. Verify current details with the provider."},{headers});
   if(kind==="stats") return Response.json({stats},{headers});
-  if(kind==="cities") return Response.json({cities,coverage:"No reviewed city entries have been published yet."},{headers});
+  if(kind==="cities") return Response.json({cities,coverage:"Reviewed city catalog; not exhaustive. Population is not app membership."},{headers});
   const url=new URL(request.url);
   const a=apps.find(app=>app.id===url.searchParams.get("a"));
   const b=apps.find(app=>app.id===url.searchParams.get("b"));

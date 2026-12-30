@@ -5,7 +5,8 @@
     "statement": "In Pew Research Center's 2022 U.S. survey, 30% of adults reported having used an online dating site or app at least once.",
     "context": "6,034 U.S. adults were surveyed July 5–17, 2022; the report was released February 2, 2023. This is lifetime use, not a measure of current members or app success.",
     "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
-    "publishedAt": "2023-02-02"
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
   },
   {
     "id": "young-use",
@@ -13,7 +14,8 @@
     "statement": "Among U.S. adults aged 18–29 in Pew's 2022 survey, 53% said they had used an online dating site or app at some point.",
     "context": "The survey covers U.S. adults ages 18–29, not exclusively enrolled college students, and does not rank dating apps.",
     "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
-    "publishedAt": "2023-02-02"
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
   },
   {
     "id": "long-term",
@@ -21,7 +23,8 @@
     "statement": "In Pew's 2022 survey, 44% of current or recent online dating users named finding a long-term partner as a major reason for using dating services.",
     "context": "Current or recent means usage within the preceding year. Respondents could have multiple reasons; the figure is not specific to Hinge, Bumble, or any individual app.",
     "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
-    "publishedAt": "2023-02-02"
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
   },
   {
     "id": "partnered",
@@ -29,6 +32,16 @@
     "statement": "Pew's 2022 survey found that 10% of partnered U.S. adults had first met their current spouse or partner through a dating site or app.",
     "context": "Partnered refers to adults who were married, cohabiting with a partner or in a committed romantic relationship. This is a share of partnered adults, not the probability that someone will find a partner online.",
     "source": "https://www.pewresearch.org/internet/2023/02/02/the-who-where-and-why-of-online-dating-in-the-u-s/",
-    "publishedAt": "2023-02-02"
+    "publishedAt": "2023-02-02",
+    "publisher": "Pew Research Center"
+  },
+  {
+    "id": "philadelphia-population",
+    "label": "1,574,281",
+    "statement": "The U.S. Census Bureau estimated Philadelphia city’s population at 1,574,281 on July 1, 2025.",
+    "context": "This is the city’s total population estimate, not the number of single residents, dating app users, or Kindred Stars members. It is not a measure of dating app activity. Vintage 2025 city estimates were released in May 2026.",
+    "source": "https://www.census.gov/quickfacts/philadelphiacitypennsylvania",
+    "publishedAt": "2026-05-14",
+    "publisher": "U.S. Census Bureau"
   }
 ]

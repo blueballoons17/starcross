@@ -198,5 +198,16 @@
     "lastmod": "2026-12-30",
     "seoTitle": "Embed a Dating App Comparison | Kindred Stars",
     "seoDescription": "Share a privacy-conscious, read-only dating app comparison widget. Choose two reviewed apps and embed their feature and pricing table."
+  },
+  {
+    "path": "/cities",
+    "title": "Dating guides by city",
+    "group": "Cities",
+    "source": "app/cities/page.tsx",
+    "description": "Explore reviewed local dating guides for U.S. cities.",
+    "markdown": "Our growing city guide catalog begins with Philadelphia. We use dated Census population estimates and official university and transit sources. City population is not app membership. [Philadelphia dating guide](/best-dating-apps-philadelphia-2026).",
+    "lastmod": "2026-12-30",
+    "seoTitle": "Dating Guides by City | Kindred Stars",
+    "seoDescription": "Explore reviewed local dating guides and research-backed city context, beginning with Philadelphia."
   }
 ]
