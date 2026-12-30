@@ -17,6 +17,8 @@
 
 - [Dating app comparisons](https://www.kindredstars.org/vs): Feature-based comparisons of dating apps, with published sources, caveats and practical selection criteria.
 - [Hinge vs Bumble: which dating app fits your style?](https://www.kindredstars.org/vs/hinge-vs-bumble): Compare Hinge and Bumble's profile formats, conversation flow, subscription approach and practical trade-offs for intentional dating.
+- [Kindred Stars vs Hinge: astrology-themed dating or prompt-led profiles?](https://www.kindredstars.org/vs/kindred-stars-vs-hinge): Compare Hinge and Kindred Stars by profile discovery, conversation style, pricing and what their matching features can actually tell you.
+- [Kindred Stars vs NUiT: comparing two astrology dating experiences](https://www.kindredstars.org/vs/kindred-stars-vs-nuit): Compare NUiT and Kindred Stars on astrology features, approximate matching scores, dating or friendship goals and practical availability.
 
 ## Cities
 
@@ -32,6 +34,8 @@
 - [Dating profile checklist](https://www.kindredstars.org/tools/profile-grader): Review dating profile basics without uploading any photos.
 - [Which dating app should I try?](https://www.kindredstars.org/tools/which-dating-app-quiz): Compare app discovery styles using a short, browser-only quiz.
 - [I want to start dating: a practical beginner's guide](https://www.kindredstars.org/guides/how-to-start-online-dating): A practical guide to deciding what you want, choosing an app, building a profile, starting conversations and planning safe first dates.
+- [Birth chart compatibility: what synastry means and how to use it thoughtfully](https://www.kindredstars.org/guides/birth-chart-compatibility): Learn what birth chart comparison means, why birth details matter, and how to interpret astrology without treating it as scientific evidence.
+- [How Kindred Stars matching works: the compatibility score explained](https://www.kindredstars.org/guides/how-kindred-stars-matching-works): Understand the current Kindred Stars compatibility heuristic, approximate chart inputs, breakdown categories, and what the score does not measure.
 
 ## Research
 
@@ -42,6 +46,8 @@
 - [Best dating apps in 2026: choose the right fit](https://www.kindredstars.org/best-dating-apps-2026): Compare Hinge, Bumble, Tinder, Coffee Meets Bagel, The League and Kindred Stars by features, price structure and dating goals.
 - [Best dating apps for college students in 2026](https://www.kindredstars.org/best-dating-apps-college-students-2026): Compare adult dating apps for college life, limited budgets, busy schedules, different relationship goals and safe campus dating.
 - [Best dating apps in Philadelphia (2026): a local guide](https://www.kindredstars.org/best-dating-apps-philadelphia-2026): Compare dating app styles for Philadelphia, from University City to Center City, with practical local dating and safety advice.
+- [Best astrology dating apps: compare chart-based and astrology-themed options](https://www.kindredstars.org/best-astrology-dating-apps): Compare Kindred Stars, NUiT and Stars Align by features, pricing considerations and the limits of astrology-based compatibility scores.
+- [Best dating apps for serious relationships: how to choose intentionally](https://www.kindredstars.org/best-dating-apps-for-serious-relationships): Compare Hinge, eharmony, Match, Coffee Meets Bagel and Kindred Stars for long-term dating goals, with practical questions to ask before subscribing.
 
 ## News
 

@@ -60,5 +60,55 @@
     "source": "https://www.theleague.com/join/",
     "strength": "Positioned around ambition and curated prospects.",
     "tradeoff": "The focus and suggested pool may be narrower; verify access and prices first."
+  },
+  {
+    "id": "nuit",
+    "name": "NUiT",
+    "url": "https://nuitapp.com/",
+    "bestFor": "Birth-chart exploration and astrological dating or friendship",
+    "price": "Check current in-app plans",
+    "source": "https://nuitapp.com/about/",
+    "strength": "Its official product materials describe natal chart insights and separate compatibility scores for different connection types.",
+    "tradeoff": "Local activity, current availability and premium features should be verified directly."
+  },
+  {
+    "id": "stars-align",
+    "name": "Stars Align",
+    "url": "https://www.starsalign.co/",
+    "bestFor": "People interested in an astrology-oriented dating experience",
+    "price": "Check beta access and current terms",
+    "source": "https://www.starsalign.co/",
+    "strength": "Its product page describes an interactive chart and relationship insights.",
+    "tradeoff": "The official site invites people to join a beta; availability may be limited."
+  },
+  {
+    "id": "eharmony",
+    "name": "eharmony",
+    "url": "https://www.eharmony.com/",
+    "bestFor": "Questionnaire-based matching and compatibility conversations",
+    "price": "Check current membership offers",
+    "source": "https://www.eharmony.com/tour/what-is-compatibility-system/",
+    "strength": "Its documented compatibility system uses a questionnaire and a profile score.",
+    "tradeoff": "The questionnaire takes time; review the current communication and membership terms."
+  },
+  {
+    "id": "match",
+    "name": "Match",
+    "url": "https://www.match.com/",
+    "bestFor": "People looking to browse profiles and filter by dating preferences",
+    "price": "Free features and optional paid plans; verify local offers",
+    "source": "https://help.match.com/hc/en-us/articles/6241306373403-Subscription-Package-Options",
+    "strength": "Its help center lists subscription features and billing details.",
+    "tradeoff": "Subscription offers and features vary, and upfront billing may differ from the displayed monthly equivalent."
+  },
+  {
+    "id": "feeld",
+    "name": "Feeld",
+    "url": "https://feeld.co/",
+    "bestFor": "Exploring different relationship styles and explicitly stated interests",
+    "price": "Free download; check current membership options",
+    "source": "https://feeld.co/about/faq",
+    "strength": "Official documentation describes identity and interest options and paired profiles.",
+    "tradeoff": "People pursue different kinds of connections; discuss expectations instead of assuming a particular goal."
   }
 ]

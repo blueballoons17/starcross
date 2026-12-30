@@ -959,7 +959,7 @@ export default function AstrologyPage() {
                 <p className="text-stone-300 text-base leading-relaxed mb-10">
                   Sun-sign matching is where most apps stop. Kindred Stars starts there and goes further.
                   We calculate your full natal chart and score compatibility across the
-                  dimensions that actually predict whether two people connect.
+                  symbolic dimensions used in traditional astrology. The current Kindred Stars score uses approximate sign-based inputs and does not predict relationship outcomes.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-14 gap-y-7 mb-12">
@@ -997,3 +997,4 @@ export default function AstrologyPage() {
     </div>
   );
 }
+

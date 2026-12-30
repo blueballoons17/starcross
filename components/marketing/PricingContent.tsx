@@ -11,7 +11,7 @@ import { PageStars } from "@/components/PageStars";
 const PAID_FEATURES = [
   "Unlimited swipes",
   "Message all your matches",
-  "Full synastry chart with planetary web",
+  "Astrology-themed compatibility visualization",
   "Deep compatibility breakdown",
   "See who liked you",
   "Priority profile visibility",
@@ -247,3 +247,4 @@ function PricingContent() {
 }
 
 export default PricingContent;
+
